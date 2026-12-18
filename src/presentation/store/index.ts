@@ -10,3 +10,11 @@ export {
   selectIsAuthenticated,
   type AuthStatus,
 } from './authSlice';
+export {
+  setSelectedStudent,
+  setSelectedYear,
+  selectSelectedStudent,
+  selectSelectedYear,
+  selectHasSelectedStudent,
+  selectHasMultipleStudents,
+} from './studentSlice';
