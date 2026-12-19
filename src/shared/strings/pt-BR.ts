@@ -10,6 +10,9 @@ export const strings = {
   common: {
     logout: 'SAIR',
     switchProfile: 'TROCAR PERFIL',
+    greeting: 'Olá,',
+    studentInfo: (className: string, rm: number, period: string) =>
+      `${className} - RM ${rm} - ${period}`,
   },
   tabs: {
     schedule: 'AGENDA',

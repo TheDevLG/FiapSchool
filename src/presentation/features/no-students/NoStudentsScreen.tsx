@@ -37,7 +37,7 @@ export function NoStudentsScreen() {
 
       <Animated.View entering={enterDown(0)}>
         <Text variant="greeting" textAlign="center" marginTop="ml">
-          Olá,{' '}
+          {strings.common.greeting}{' '}
           <Text variant="greetingStrong">
             {guardian?.firstName.toUpperCase()}
           </Text>

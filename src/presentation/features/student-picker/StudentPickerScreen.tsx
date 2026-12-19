@@ -24,7 +24,11 @@ type StudentCardProps = {
 };
 
 function StudentCard({ student, selected, onPress, isFirst }: StudentCardProps) {
-  const info = `${student.className} - RM ${student.rm} - ${student.period}`;
+  const info = strings.common.studentInfo(
+    student.className,
+    student.rm,
+    student.period,
+  );
   const fullName = `${student.firstName} ${student.lastName}`.toUpperCase();
 
   return (
