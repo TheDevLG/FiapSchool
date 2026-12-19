@@ -4,7 +4,7 @@ import Reanimated from 'react-native-reanimated';
 
 import { Button, Screen } from '@/presentation/components';
 import { useKeyboardLift } from '@/presentation/hooks';
-import { Text, enterDown, enterUp } from '@/presentation/theme';
+import { Text, enterDown, enterUp, theme } from '@/presentation/theme';
 import {
   login,
   resetStatus,
@@ -145,6 +145,6 @@ const styles = StyleSheet.create({
     marginTop: 40,
   },
   error: {
-    marginTop: 32,
+    marginTop: theme.spacing.xxl,
   },
 });

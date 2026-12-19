@@ -4,7 +4,7 @@ import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
 
 import { Screen, TextButton } from '@/presentation/components';
-import { Box, Text, enterUp } from '@/presentation/theme';
+import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { Student } from '@/domain';
 import {
   selectGuardian,
@@ -114,6 +114,6 @@ export function StudentPickerScreen() {
 
 const styles = StyleSheet.create({
   cards: { marginTop: 64 },
-  cardSpacing: { marginTop: 16 },
+  cardSpacing: { marginTop: theme.spacing.ml },
   cardInfo: { marginTop: 18 },
 });

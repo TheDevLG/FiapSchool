@@ -52,10 +52,10 @@ export function ReportScreen() {
 
 const styles = StyleSheet.create({
   title: { marginTop: 64 },
-  content: { marginHorizontal: 16, marginTop: 16 },
+  content: { marginHorizontal: theme.spacing.ml, marginTop: theme.spacing.ml },
   // The entering-animation wrapper must out-rank the terms list so the year
   // dropdown's overlay panel floats above it (zIndex only orders siblings).
   dropdownLayer: { zIndex: theme.zIndices.overlay },
-  terms: { flex: 1, marginTop: 16 },
-  termsContent: { paddingBottom: 24 },
+  terms: { flex: 1, marginTop: theme.spacing.ml },
+  termsContent: { paddingBottom: theme.spacing.xl },
 });

@@ -6,7 +6,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { Box, Text, durations, easings } from '@/presentation/theme';
+import { Box, Text, durations, easings, theme } from '@/presentation/theme';
 import type { Theme } from '@/presentation/theme';
 
 import { Icon } from './Icon';
@@ -147,5 +147,5 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
   },
-  optionSpacing: { marginTop: 16 },
+  optionSpacing: { marginTop: theme.spacing.ml },
 });
