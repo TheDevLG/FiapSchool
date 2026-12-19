@@ -1,27 +1,61 @@
 import React from 'react';
-import { StyleSheet } from 'react-native';
+import { ScrollView, StyleSheet } from 'react-native';
+import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 
-import { Header, Screen } from '@/presentation/components';
-import { Text } from '@/presentation/theme';
+import { Dropdown, Header, Screen } from '@/presentation/components';
+import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { RootStackParamList } from '@/presentation/navigation/types';
 import { strings } from '@/shared/strings/pt-BR';
+
+import { TermAccordion } from './TermAccordion';
+import { useReportView } from './useReportView';
 
 export function ReportScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
+  const { yearOptions, selectedYear, selectYear, terms } = useReportView();
 
   return (
     <Screen edges={['top']}>
       <Header onSwitchProfile={() => navigation.navigate('StudentPicker')} />
-      <Text variant="screenTitle" textAlign="center" style={styles.title}>
-        {strings.tabs.report}
-      </Text>
+
+      <Animated.View entering={enterUp(0)}>
+        <Text variant="screenTitle" textAlign="center" style={styles.title}>
+          {strings.tabs.report}
+        </Text>
+      </Animated.View>
+
+      <Box flex={1} style={styles.content}>
+        <Animated.View entering={enterUp(1)} style={styles.dropdownLayer}>
+          <Dropdown
+            options={yearOptions}
+            selectedKey={selectedYear}
+            onSelect={selectYear}
+            paddingHorizontal="m"
+          />
+        </Animated.View>
+
+        <ScrollView
+          style={styles.terms}
+          contentContainerStyle={styles.termsContent}
+          showsVerticalScrollIndicator={false}>
+          {terms.map((term, index) => (
+            <TermAccordion key={term.number} term={term} index={index} />
+          ))}
+        </ScrollView>
+      </Box>
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
   title: { marginTop: 64 },
+  content: { marginHorizontal: 16, marginTop: 16 },
+  // The entering-animation wrapper must out-rank the terms list so the year
+  // dropdown's overlay panel floats above it (zIndex only orders siblings).
+  dropdownLayer: { zIndex: theme.zIndices.overlay },
+  terms: { flex: 1, marginTop: 16 },
+  termsContent: { paddingBottom: 24 },
 });
