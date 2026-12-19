@@ -4,7 +4,7 @@ import Reanimated from 'react-native-reanimated';
 
 import { Button, Screen } from '@/presentation/components';
 import { useKeyboardLift } from '@/presentation/hooks';
-import { Text, enterDown, enterUp, theme } from '@/presentation/theme';
+import { Text, enterDown, enterUp, exitUp, theme } from '@/presentation/theme';
 import {
   login,
   resetStatus,
@@ -106,13 +106,15 @@ export function LoginScreen() {
           </View>
 
           {errorMessage ? (
-            <Text
-              variant="bodyMedium"
-              color="primary"
-              textAlign="center"
-              style={styles.error}>
-              {errorMessage}
-            </Text>
+            <Reanimated.View entering={enterDown(0)} exiting={exitUp()}>
+              <Text
+                variant="bodyMedium"
+                color="primary"
+                textAlign="center"
+                style={styles.error}>
+                {errorMessage}
+              </Text>
+            </Reanimated.View>
           ) : null}
         </Reanimated.View>
       </Animated.View>

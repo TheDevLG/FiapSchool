@@ -31,6 +31,7 @@ jest.mock('react-native-reanimated', () => {
     FadeInUp: animationBuilder,
     FadeInDown: animationBuilder,
     FadeOut: animationBuilder,
+    FadeOutUp: animationBuilder,
     LinearTransition: animationBuilder,
   };
 });

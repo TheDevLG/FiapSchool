@@ -1,4 +1,4 @@
-import { Easing, FadeInDown, FadeInUp } from 'react-native-reanimated';
+import { Easing, FadeInDown, FadeInUp, FadeOutUp } from 'react-native-reanimated';
 
 export const durations = {
   fast: 150,
@@ -23,4 +23,10 @@ export function enterUp(index = 0) {
 // Fade/slide-down entrance (e.g. a logo descending into place).
 export function enterDown(index = 0) {
   return FadeInDown.duration(durations.base).delay(index * STAGGER);
+}
+
+// Fade/slide-up exit, for a transient element (e.g. a validation message) that
+// is removed; quicker than the entrance so it clears without lingering.
+export function exitUp() {
+  return FadeOutUp.duration(durations.fast);
 }
