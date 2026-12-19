@@ -31,7 +31,7 @@ export function SubjectRow({ subject, first = false }: SubjectRowProps) {
   }));
 
   const toggle = () => {
-    setOpen((current) => {
+    setOpen(current => {
       progress.value = withTiming(current ? 0 : 1, {
         duration: durations.fast,
         easing: easings.standard,
@@ -70,7 +70,9 @@ export function SubjectRow({ subject, first = false }: SubjectRowProps) {
             <Text variant="captionMedium" style={styles.label}>
               {strings.report.absencesLabel}
             </Text>
-            <Text variant="captionMedium">{formatAbsences(subject.absences)}</Text>
+            <Text variant="captionMedium">
+              {formatAbsences(subject.absences)}
+            </Text>
           </Box>
         </Animated.View>
       ) : null}

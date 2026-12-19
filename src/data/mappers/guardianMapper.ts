@@ -20,7 +20,11 @@ import type {
 function mapClassSession(dto: AulaDto): ClassSession {
   // "07:15 - 08:00" -> { startTime, endTime }
   const [startTime = '', endTime = ''] = dto.horario.split(' - ');
-  return { startTime: startTime.trim(), endTime: endTime.trim(), subject: dto.disciplina };
+  return {
+    startTime: startTime.trim(),
+    endTime: endTime.trim(),
+    subject: dto.disciplina,
+  };
 }
 
 function mapScheduleDay(dto: AgendaDiaDto): ScheduleDay {
@@ -32,11 +36,18 @@ function mapSubjectGrade(dto: DisciplinaDto): SubjectGrade {
 }
 
 function mapTerm(dto: TrimestreDto): Term {
-  return { number: dto.trimestre, subjects: dto.disciplinas.map(mapSubjectGrade) };
+  return {
+    number: dto.trimestre,
+    subjects: dto.disciplinas.map(mapSubjectGrade),
+  };
 }
 
 function mapReportCard(dto: BoletimAnoDto): ReportCard {
-  return { year: dto.ano, className: dto.turma, terms: dto.trimestres.map(mapTerm) };
+  return {
+    year: dto.ano,
+    className: dto.turma,
+    terms: dto.trimestres.map(mapTerm),
+  };
 }
 
 function mapStudent(dto: AlunoDto): Student {

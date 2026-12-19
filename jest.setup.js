@@ -5,7 +5,7 @@ import 'react-native-gesture-handler/jestSetup';
 // the native runtime; use a minimal manual mock of the API surface we rely on.
 jest.mock('react-native-reanimated', () => {
   const { View } = require('react-native');
-  const passthrough = (value) => value;
+  const passthrough = value => value;
   const Easing = {
     bezier: () => passthrough,
     in: passthrough,
@@ -21,11 +21,11 @@ jest.mock('react-native-reanimated', () => {
   });
   return {
     __esModule: true,
-    default: { View, createAnimatedComponent: (component) => component },
+    default: { View, createAnimatedComponent: component => component },
     View,
-    useSharedValue: (initial) => ({ value: initial }),
+    useSharedValue: initial => ({ value: initial }),
     useAnimatedStyle: () => ({}),
-    withTiming: (toValue) => toValue,
+    withTiming: toValue => toValue,
     Easing,
     FadeIn: animationBuilder,
     FadeInUp: animationBuilder,

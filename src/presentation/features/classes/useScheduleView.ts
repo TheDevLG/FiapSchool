@@ -18,7 +18,7 @@ export function useScheduleView(): ScheduleView {
 
   const dayOptions = useMemo<DropdownOption[]>(
     () =>
-      schedule.map((day) => ({
+      schedule.map(day => ({
         key: day.date,
         label: formatScheduleDate(day.date),
       })),
@@ -27,15 +27,13 @@ export function useScheduleView(): ScheduleView {
 
   // The agenda opens on Monday by default (falls back to the first day).
   const defaultDate =
-    schedule.find((day) => isMonday(day.date))?.date ??
-    schedule[0]?.date ??
-    '';
+    schedule.find(day => isMonday(day.date))?.date ?? schedule[0]?.date ?? '';
 
   const [selectedDate, setSelectedDate] = useState(defaultDate);
 
   const selectedDay =
-    schedule.find((day) => day.date === selectedDate) ??
-    schedule.find((day) => day.date === defaultDate);
+    schedule.find(day => day.date === selectedDate) ??
+    schedule.find(day => day.date === defaultDate);
 
   return {
     dayOptions,

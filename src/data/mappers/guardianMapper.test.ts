@@ -28,8 +28,14 @@ const dto: ResponsavelDto = {
           ano: '2025',
           turma: '7EF',
           trimestres: [
-            { trimestre: 1, disciplinas: [{ nome: 'Arte', nota: 6.5, faltas: 2 }] },
-            { trimestre: 2, disciplinas: [{ nome: 'Arte', nota: null, faltas: null }] },
+            {
+              trimestre: 1,
+              disciplinas: [{ nome: 'Arte', nota: 6.5, faltas: 2 }],
+            },
+            {
+              trimestre: 2,
+              disciplinas: [{ nome: 'Arte', nota: null, faltas: null }],
+            },
           ],
         },
       ],

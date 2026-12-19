@@ -49,7 +49,7 @@ export function Dropdown({
   }));
 
   const selectedLabel =
-    options.find((option) => option.key === selectedKey)?.label ?? '';
+    options.find(option => option.key === selectedKey)?.label ?? '';
 
   const animateTo = (next: boolean) => {
     progress.value = withTiming(next ? 1 : 0, {
@@ -59,7 +59,7 @@ export function Dropdown({
   };
 
   const toggle = () => {
-    setOpen((current) => {
+    setOpen(current => {
       animateTo(!current);
       return !current;
     });

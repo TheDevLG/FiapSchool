@@ -5,17 +5,17 @@
 
 ## 1. Stack
 
-| Camada | Escolha | Justificativa |
-|---|---|---|
-| Base | **React Native CLI + TypeScript** | Obrigatório |
-| Tema/UI | **Restyle** | Obrigatório; tokens espelham o Figma |
-| Estado | **Redux Toolkit** (slices estilo *ducks*) | Padrão atual do Redux; menos boilerplate; bom sinal de senioridade |
-| Sessão | **redux-persist + react-native-mmkv** | Persistência rápida → "manter sessão ao reabrir" |
-| Navegação | **React Navigation** (native-stack + bottom-tabs) | Padrão de mercado |
-| Animação | **Reanimated 4** (+ Gesture Handler) | UI thread = fluido; v4 é a linha alinhada ao New Architecture do RN 0.89 |
-| Formulário | **react-hook-form + zod** | Validação testável de login/CPF |
-| Testes | **Jest + React Native Testing Library** | Unit + componente; coverage HTML nativo |
-| Qualidade | ESLint + Prettier + Husky + lint-staged + commitlint | Padrão + Conventional Commits garantidos |
+| Camada     | Escolha                                              | Justificativa                                                            |
+| ---------- | ---------------------------------------------------- | ------------------------------------------------------------------------ |
+| Base       | **React Native CLI + TypeScript**                    | Obrigatório                                                              |
+| Tema/UI    | **Restyle**                                          | Obrigatório; tokens espelham o Figma                                     |
+| Estado     | **Redux Toolkit** (slices estilo _ducks_)            | Padrão atual do Redux; menos boilerplate; bom sinal de senioridade       |
+| Sessão     | **redux-persist + react-native-mmkv**                | Persistência rápida → "manter sessão ao reabrir"                         |
+| Navegação  | **React Navigation** (native-stack + bottom-tabs)    | Padrão de mercado                                                        |
+| Animação   | **Reanimated 4** (+ Gesture Handler)                 | UI thread = fluido; v4 é a linha alinhada ao New Architecture do RN 0.89 |
+| Formulário | **react-hook-form + zod**                            | Validação testável de login/CPF                                          |
+| Testes     | **Jest + React Native Testing Library**              | Unit + componente; coverage HTML nativo                                  |
+| Qualidade  | ESLint + Prettier + Husky + lint-staged + commitlint | Padrão + Conventional Commits garantidos                                 |
 
 ## 2. Arquitetura (Clean leve + SOLID pragmático)
 

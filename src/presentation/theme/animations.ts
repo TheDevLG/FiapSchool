@@ -1,4 +1,9 @@
-import { Easing, FadeInDown, FadeInUp, FadeOutUp } from 'react-native-reanimated';
+import {
+  Easing,
+  FadeInDown,
+  FadeInUp,
+  FadeOutUp,
+} from 'react-native-reanimated';
 
 export const durations = {
   fast: 150,

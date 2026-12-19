@@ -23,7 +23,12 @@ type StudentCardProps = {
   isFirst: boolean;
 };
 
-function StudentCard({ student, selected, onPress, isFirst }: StudentCardProps) {
+function StudentCard({
+  student,
+  selected,
+  onPress,
+  isFirst,
+}: StudentCardProps) {
   const info = strings.common.studentInfo(
     student.className,
     student.rm,

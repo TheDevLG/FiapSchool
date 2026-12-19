@@ -1,6 +1,9 @@
 import type { ClassSession, Student } from '@/domain';
 
-export function getDailyClasses(student: Student, date: string): ClassSession[] {
+export function getDailyClasses(
+  student: Student,
+  date: string,
+): ClassSession[] {
   const day = student.schedule.find(scheduleDay => scheduleDay.date === date);
   return day ? day.classes : [];
 }

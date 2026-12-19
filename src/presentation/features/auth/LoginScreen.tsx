@@ -42,8 +42,8 @@ export function LoginScreen() {
   const errorMessage = cpfFormatError
     ? strings.login.invalidCpf
     : status === 'error'
-      ? strings.login.invalidCredentials
-      : null;
+    ? strings.login.invalidCredentials
+    : null;
   const canSubmit = isValidCpf(cpf) && password.length > 0;
 
   // Only the CPF-format error reserves lift: it appears while the keyboard
@@ -95,7 +95,10 @@ export function LoginScreen() {
             onSubmitEditing={() => passwordRef.current?.focus()}
           />
 
-          <View ref={fieldRef} onLayout={onFieldLayout} style={styles.secondField}>
+          <View
+            ref={fieldRef}
+            onLayout={onFieldLayout}
+            style={styles.secondField}>
             <LabeledField
               ref={passwordRef}
               label={strings.login.passwordLabel}

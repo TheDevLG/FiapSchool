@@ -28,7 +28,11 @@ export const login = createAsyncThunk<
   LoginCredentials,
   { rejectValue: 'INVALID_CREDENTIALS' }
 >('auth/login', async ({ cpf, password }, { rejectWithValue }) => {
-  const guardian = await authenticateGuardian(guardianRepository, cpf, password);
+  const guardian = await authenticateGuardian(
+    guardianRepository,
+    cpf,
+    password,
+  );
   if (!guardian) {
     return rejectWithValue('INVALID_CREDENTIALS');
   }
@@ -68,6 +72,7 @@ export const { logout, resetStatus } = authSlice.actions;
 type AuthSlice = { auth: AuthState };
 export const selectGuardian = (state: AuthSlice) => state.auth.guardian;
 export const selectAuthStatus = (state: AuthSlice) => state.auth.status;
-export const selectIsAuthenticated = (state: AuthSlice) => state.auth.guardian !== null;
+export const selectIsAuthenticated = (state: AuthSlice) =>
+  state.auth.guardian !== null;
 
 export default authSlice.reducer;
