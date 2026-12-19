@@ -38,17 +38,19 @@ export function LoginScreen() {
 
   // Only flag an invalid CPF once it is fully typed, to avoid nagging mid-entry.
   const cpfComplete = cpf.length === CPF_MASK_LENGTH;
-  const errorMessage =
-    cpfComplete && !isValidCpf(cpf)
-      ? strings.login.invalidCpf
-      : status === 'error'
-        ? strings.login.invalidCredentials
-        : null;
+  const cpfFormatError = cpfComplete && !isValidCpf(cpf);
+  const errorMessage = cpfFormatError
+    ? strings.login.invalidCpf
+    : status === 'error'
+      ? strings.login.invalidCredentials
+      : null;
   const canSubmit = isValidCpf(cpf) && password.length > 0;
 
-  // Consumes `errorMessage`, so it follows the derived values (data dependency).
+  // Only the CPF-format error reserves lift: it appears while the keyboard
+  // stays open, so the content must rise to keep it visible. The credentials
+  // error appears on submit, which dismisses the keyboard and frees that space.
   const { translateY, fieldRef, onFieldLayout } = useKeyboardLift({
-    extraBottomSpace: errorMessage ? ERROR_BLOCK_HEIGHT : 0,
+    extraBottomSpace: cpfFormatError ? ERROR_BLOCK_HEIGHT : 0,
   });
 
   const clearErrorOnEdit = () => {

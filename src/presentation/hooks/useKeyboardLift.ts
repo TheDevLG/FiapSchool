@@ -5,6 +5,9 @@ import { useKeyboardAnimation } from 'react-native-keyboard-controller';
 import { durations } from '@/presentation/theme';
 
 const DEFAULT_KEYBOARD_GAP = 24;
+// Over the keyboard's final descent, ease the reserved-space lift back out in
+// step with it, instead of dropping it in the last pixel before it closes.
+const RESERVED_LIFT_RELEASE = 96;
 // Lock the measurement in once the field's bottom holds steady for this many
 // frames, or give up polling after this many, whichever comes first.
 const STABLE_FRAMES = 2;
@@ -109,7 +112,7 @@ export function useKeyboardLift({
   }, [extraBottomSpace, reservedSpace]);
 
   const keyboardLiftSign = keyboardHeight.interpolate({
-    inputRange: [-1, 0],
+    inputRange: [-RESERVED_LIFT_RELEASE, 0],
     outputRange: [-1, 0],
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
