@@ -111,6 +111,19 @@ Export do Figma em `_design-export/` (fora do app, não versionado): tokens, spe
 tela, resoluções de divergência de pixel (`inconsistencias.json`), ícones e PNGs de
 referência de cada estado. Os tokens do tema derivam desse export.
 
+Durante a implementação, o **MCP oficial do Figma** foi usado para ler specs, medidas e
+tokens de cada tela diretamente do arquivo de design. Isso tornou o ajuste
+**pixel-perfect** mais rápido e preciso — comparando o render no device com a referência
+e conferindo medidas na fonte — e reduziu divergências entre design e código.
+
+## Decisões de produto
+
+- **Espaçamento título → dropdown padronizado entre Agenda e Boletim.** O Figma trazia
+  valores diferentes para o espaço entre o nome da tela (AGENDA / BOLETIM) e o dropdown
+  logo abaixo. Optamos por padronizar as duas telas pelo valor do Boletim, em nome da
+  consistência visual. Numa situação real, levaríamos essa divergência ao time de UI/UX
+  para confirmar o espaçamento pretendido, em vez de decidir unilateralmente.
+
 ## Convenções
 
 Detalhadas em [`AGENTS.md`](AGENTS.md) e [`specs/constitution.md`](specs/constitution.md):
