@@ -8,9 +8,11 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 import { theme } from '@/presentation/theme';
 import { LoginScreen } from '@/presentation/features/auth';
+import { NoStudentsScreen } from '@/presentation/features/no-students';
 import { StudentPickerScreen } from '@/presentation/features/student-picker';
 import {
   selectHasSelectedStudent,
+  selectHasStudents,
   selectIsAuthenticated,
   useAppSelector,
 } from '@/presentation/store';
@@ -34,6 +36,7 @@ const navigationTheme: NavigationTheme = {
 
 export function RootNavigator() {
   const isAuthenticated = useAppSelector(selectIsAuthenticated);
+  const hasStudents = useAppSelector(selectHasStudents);
   const hasSelectedStudent = useAppSelector(selectHasSelectedStudent);
 
   return (
@@ -41,6 +44,8 @@ export function RootNavigator() {
       <Stack.Navigator screenOptions={{ headerShown: false }}>
         {!isAuthenticated ? (
           <Stack.Screen name="Login" component={LoginScreen} />
+        ) : !hasStudents ? (
+          <Stack.Screen name="NoStudents" component={NoStudentsScreen} />
         ) : !hasSelectedStudent ? (
           // More than one student and none chosen yet: force the picker first. A
           // distinct route name lets the stack move to MainTabs once one is chosen.

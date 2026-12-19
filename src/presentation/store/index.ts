@@ -17,4 +17,5 @@ export {
   selectSelectedYear,
   selectHasSelectedStudent,
   selectHasMultipleStudents,
+  selectHasStudents,
 } from './studentSlice';

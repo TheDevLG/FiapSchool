@@ -4,6 +4,7 @@ import authReducer, { login, logout } from './authSlice';
 import studentReducer, {
   selectHasMultipleStudents,
   selectHasSelectedStudent,
+  selectHasStudents,
   selectSelectedStudent,
   selectSelectedYear,
   setSelectedStudent,
@@ -48,6 +49,14 @@ describe('studentSlice', () => {
   it('reports multiple students for a guardian with more than one', async () => {
     const store = await makeLoggedInStore();
     expect(selectHasMultipleStudents(store.getState())).toBe(true);
+  });
+
+  it('reports no students before login and students once logged in', async () => {
+    const store = makeStore();
+    expect(selectHasStudents(store.getState())).toBe(false);
+
+    await store.dispatch(login({ cpf: '969.294.560-04', password: '123456' }));
+    expect(selectHasStudents(store.getState())).toBe(true);
   });
 
   it('switches the selected student and resets the chosen year', async () => {

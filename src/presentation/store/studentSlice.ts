@@ -69,4 +69,7 @@ export const selectHasSelectedStudent = (state: StudentSlice): boolean =>
 export const selectHasMultipleStudents = (state: StudentSlice): boolean =>
   selectStudents(state).length > 1;
 
+export const selectHasStudents = (state: StudentSlice): boolean =>
+  selectStudents(state).length > 0;
+
 export default studentSlice.reducer;
