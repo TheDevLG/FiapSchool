@@ -64,10 +64,10 @@ export function ClassesScreen() {
 
 const styles = StyleSheet.create({
   title: { marginTop: 64 },
-  content: { marginHorizontal: 24, marginTop: 16 },
+  content: { marginHorizontal: theme.spacing.xl, marginTop: theme.spacing.ml },
   // The entering-animation wrapper must out-rank the list so the dropdown's
   // overlay panel floats above it (zIndex only orders siblings of one parent).
   dropdownLayer: { zIndex: theme.zIndices.overlay },
-  list: { flex: 1, marginTop: 24, marginLeft: 16 },
-  listContent: { paddingBottom: 24 },
+  list: { flex: 1, marginTop: theme.spacing.xl, marginLeft: theme.spacing.ml },
+  listContent: { paddingBottom: theme.spacing.xl },
 });

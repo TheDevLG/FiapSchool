@@ -9,7 +9,7 @@ import Animated, {
 } from 'react-native-reanimated';
 
 import { Icon } from '@/presentation/components';
-import { Box, Text, durations, easings, enterUp } from '@/presentation/theme';
+import { Box, Text, durations, easings, enterUp, theme } from '@/presentation/theme';
 import type { Term } from '@/domain/entities';
 import { strings } from '@/shared/strings/pt-BR';
 
@@ -85,7 +85,7 @@ export function TermAccordion({ term, index }: TermAccordionProps) {
 }
 
 const styles = StyleSheet.create({
-  closedSpacing: { marginBottom: 16 },
-  openSpacing: { marginBottom: 32 },
-  subjects: { marginTop: 16, marginLeft: 12 },
+  closedSpacing: { marginBottom: theme.spacing.ml },
+  openSpacing: { marginBottom: theme.spacing.xxl },
+  subjects: { marginTop: theme.spacing.ml, marginLeft: theme.spacing.m },
 });

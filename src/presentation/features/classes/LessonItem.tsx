@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
 
-import { Box, Text, enterUp } from '@/presentation/theme';
+import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { ClassSession } from '@/domain/entities';
 
 type LessonItemProps = {
@@ -30,7 +30,7 @@ export function LessonItem({ session, index }: LessonItemProps) {
 
 const styles = StyleSheet.create({
   row: { flexDirection: 'row' },
-  spacing: { marginTop: 16 },
+  spacing: { marginTop: theme.spacing.ml },
   bullet: {
     width: 6,
     height: 6,

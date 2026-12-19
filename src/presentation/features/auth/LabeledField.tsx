@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, TextInput } from 'react-native';
 import { useTheme } from '@shopify/restyle';
 
-import { Box, Text } from '@/presentation/theme';
+import { Box, Text, theme } from '@/presentation/theme';
 import type { Theme } from '@/presentation/theme';
 
 type LabeledFieldProps = {
@@ -89,6 +89,6 @@ const styles = StyleSheet.create({
     height: 44,
     paddingVertical: 0,
     marginTop: 25,
-    marginBottom: 8,
+    marginBottom: theme.spacing.s,
   },
 });
