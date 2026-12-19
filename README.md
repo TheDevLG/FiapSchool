@@ -36,14 +36,42 @@ o CPF é comparado **sem máscara**; todo texto de interface fica centralizado e
 
 ## Como rodar
 
-> **Plataforma de desenvolvimento/validação:** Android. iOS é escrito de forma
-> compatível, mas só compila no macOS (ver [`specs/plan.md`](specs/plan.md) §8).
+Passo a passo a partir de um clone limpo do repositório.
+
+### Pré-requisitos
+
+- **Node** ≥ 22.11 e **Yarn** (o projeto fixa o Yarn 3.6.4 via `packageManager`;
+  rode `corepack enable` para usá-lo automaticamente)
+- **JDK 17**
+- **Android:** Android Studio com o SDK, e um emulador aberto **ou** um dispositivo
+  físico com a depuração USB ativada
+- **iOS:** macOS com **Xcode** (e as Command Line Tools) e **Ruby + Bundler + CocoaPods**
+
+### 1. Instalar as dependências
 
 ```bash
+corepack enable        # garante o Yarn 3.6.4 do projeto
 yarn install
-yarn start            # Metro
-yarn android          # emulador/dispositivo Android
-yarn ios              # apenas macOS (cd ios && pod install antes, se aplicável)
+```
+
+### 2a. Android
+
+```bash
+# com um emulador aberto ou um dispositivo conectado:
+yarn android
+```
+
+O Metro sobe junto. Para iniciá-lo à parte, rode `yarn start` em outro terminal.
+
+### 2b. iOS (macOS)
+
+```bash
+# instala os pods nativos (primeira vez e sempre que mudar dependências nativas)
+bundle install
+cd ios && bundle exec pod install && cd ..
+
+# sobe o app no simulador (ou dispositivo):
+yarn ios
 ```
 
 Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data/sources/responsaveis.json)):
@@ -70,7 +98,7 @@ Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data
 ```bash
 yarn typecheck        # tsc --noEmit
 yarn lint             # ESLint
-yarn test             # Jest (9 suítes, 45 testes)
+yarn test             # Jest (9 suítes, 46 testes)
 yarn test:coverage    # relatório HTML em coverage/lcov-report/index.html
 ```
 
