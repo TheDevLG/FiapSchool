@@ -108,7 +108,12 @@ export function LoginScreen() {
           </View>
 
           {errorMessage ? (
-            <Reanimated.View entering={enterDown(0)} exiting={exitUp()}>
+            // The credentials error clears while it sits behind the keyboard, so
+            // easing its exit would only flash a sliver above the keyboard. Only
+            // the CPF error, which is lifted into view, is worth animating out.
+            <Reanimated.View
+              entering={enterDown(0)}
+              exiting={cpfFormatError ? exitUp() : undefined}>
               <Text
                 variant="bodyMedium"
                 color="primary"
