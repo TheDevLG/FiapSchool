@@ -1,27 +1,73 @@
 import React from 'react';
-import { StyleSheet } from 'react-native';
+import { ScrollView, StyleSheet } from 'react-native';
+import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 
-import { Header, Screen } from '@/presentation/components';
-import { Text } from '@/presentation/theme';
+import { Dropdown, Header, Screen } from '@/presentation/components';
+import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { RootStackParamList } from '@/presentation/navigation/types';
 import { strings } from '@/shared/strings/pt-BR';
+
+import { EmptyDay } from './EmptyDay';
+import { LessonItem } from './LessonItem';
+import { useScheduleView } from './useScheduleView';
 
 export function ClassesScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
+  const { dayOptions, selectedDate, selectDate, classes } = useScheduleView();
+
+  const hasClasses = classes.length > 0;
 
   return (
     <Screen edges={['top']}>
       <Header onSwitchProfile={() => navigation.navigate('StudentPicker')} />
-      <Text variant="screenTitle" textAlign="center" style={styles.title}>
-        {strings.tabs.schedule}
-      </Text>
+
+      <Animated.View entering={enterUp(0)}>
+        <Text variant="screenTitle" textAlign="center" style={styles.title}>
+          {strings.tabs.schedule}
+        </Text>
+      </Animated.View>
+
+      <Box flex={1} style={styles.content}>
+        <Animated.View entering={enterUp(1)} style={styles.dropdownLayer}>
+          <Dropdown
+            options={dayOptions}
+            selectedKey={selectedDate}
+            onSelect={selectDate}
+          />
+        </Animated.View>
+
+        {hasClasses ? (
+          <ScrollView
+            style={styles.list}
+            contentContainerStyle={styles.listContent}
+            showsVerticalScrollIndicator={false}>
+            {classes.map((session, index) => (
+              <LessonItem
+                key={`${session.startTime}-${session.subject}-${index}`}
+                session={session}
+                index={index}
+              />
+            ))}
+          </ScrollView>
+        ) : (
+          <Animated.View entering={enterUp(2)}>
+            <EmptyDay />
+          </Animated.View>
+        )}
+      </Box>
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
   title: { marginTop: 64 },
+  content: { marginHorizontal: 24, marginTop: 32 },
+  // The entering-animation wrapper must out-rank the list so the dropdown's
+  // overlay panel floats above it (zIndex only orders siblings of one parent).
+  dropdownLayer: { zIndex: theme.zIndices.overlay },
+  list: { flex: 1, marginTop: 24, marginLeft: 16 },
+  listContent: { paddingBottom: 24 },
 });
