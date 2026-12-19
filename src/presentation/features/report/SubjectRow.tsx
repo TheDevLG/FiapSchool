@@ -10,7 +10,7 @@ import Animated, {
 } from 'react-native-reanimated';
 
 import { Icon } from '@/presentation/components';
-import { Box, Text, durations, easings } from '@/presentation/theme';
+import { Box, Text, durations, easings, theme } from '@/presentation/theme';
 import type { SubjectGrade } from '@/domain/entities';
 import { formatAbsences, formatGrade } from '@/shared/utils/grade';
 import { strings } from '@/shared/strings/pt-BR';
@@ -31,7 +31,7 @@ export function SubjectRow({ subject, first = false }: SubjectRowProps) {
   }));
 
   const toggle = () => {
-    setOpen((current) => {
+    setOpen(current => {
       progress.value = withTiming(current ? 0 : 1, {
         duration: durations.fast,
         easing: easings.standard,
@@ -70,7 +70,9 @@ export function SubjectRow({ subject, first = false }: SubjectRowProps) {
             <Text variant="captionMedium" style={styles.label}>
               {strings.report.absencesLabel}
             </Text>
-            <Text variant="captionMedium">{formatAbsences(subject.absences)}</Text>
+            <Text variant="captionMedium">
+              {formatAbsences(subject.absences)}
+            </Text>
           </Box>
         </Animated.View>
       ) : null}
@@ -79,7 +81,7 @@ export function SubjectRow({ subject, first = false }: SubjectRowProps) {
 }
 
 const styles = StyleSheet.create({
-  spacing: { marginTop: 20 },
+  spacing: { marginTop: theme.spacing.l },
   label: { width: 51 },
   // The 17dp row is a small touch target; enlarge it without affecting layout.
   hitSlop: { top: 10, bottom: 10 },

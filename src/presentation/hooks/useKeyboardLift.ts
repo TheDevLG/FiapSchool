@@ -1,8 +1,13 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Dimensions, View } from 'react-native';
 import { useKeyboardAnimation } from 'react-native-keyboard-controller';
 
+import { durations } from '@/presentation/theme';
+
 const DEFAULT_KEYBOARD_GAP = 24;
+// Over the keyboard's final descent, ease the reserved-space lift back out in
+// step with it, instead of dropping it in the last pixel before it closes.
+const RESERVED_LIFT_RELEASE = 96;
 // Lock the measurement in once the field's bottom holds steady for this many
 // frames, or give up polling after this many, whichever comes first.
 const STABLE_FRAMES = 2;
@@ -18,7 +23,7 @@ type UseKeyboardLiftOptions = {
 type FieldRef = React.ComponentRef<typeof View>;
 
 type KeyboardLift = {
-  translateY: Animated.AnimatedInterpolation<number>;
+  translateY: Animated.AnimatedAddition;
   fieldRef: React.RefObject<FieldRef | null>;
   onFieldLayout: () => void;
 };
@@ -84,15 +89,38 @@ export function useKeyboardLift({
   };
 
   // The hook's height goes 0 -> -keyboardHeight. Lift only once the keyboard
-  // would cover the content to reveal.
-  const contentBottom = fieldBottom + extraBottomSpace;
-  const liftThreshold = Math.max(1, windowHeight - contentBottom - gap);
-  const translateY = keyboardHeight.interpolate({
+  // would cover the tracked field.
+  const liftThreshold = Math.max(1, windowHeight - fieldBottom - gap);
+  const baseTranslateY = keyboardHeight.interpolate({
     inputRange: [-(liftThreshold + 1), -liftThreshold, 0],
     outputRange: [-1, 0, 0],
     extrapolateLeft: 'extend',
     extrapolateRight: 'clamp',
   });
+
+  // Reserved room below the field (e.g. an error message) gets its own timed
+  // lift, so it eases in and out instead of snapping when the caller toggles
+  // extraBottomSpace. It applies only while the keyboard is up — otherwise the
+  // field and the space below it already sit in view and need no lift.
+  const reservedSpace = useRef(new Animated.Value(extraBottomSpace)).current;
+  useEffect(() => {
+    Animated.timing(reservedSpace, {
+      toValue: extraBottomSpace,
+      duration: durations.base,
+      useNativeDriver: true,
+    }).start();
+  }, [extraBottomSpace, reservedSpace]);
+
+  const keyboardLiftSign = keyboardHeight.interpolate({
+    inputRange: [-RESERVED_LIFT_RELEASE, 0],
+    outputRange: [-1, 0],
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const translateY = Animated.add(
+    baseTranslateY,
+    Animated.multiply(reservedSpace, keyboardLiftSign),
+  );
 
   return { translateY, fieldRef, onFieldLayout };
 }

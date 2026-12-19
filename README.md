@@ -19,7 +19,7 @@ Projeto desenvolvido sob **Spec-Driven Development** — a especificação vive 
 
 ## Arquitetura
 
-Clean Architecture *light*, com dependências apontando sempre para dentro:
+Clean Architecture _light_, com dependências apontando sempre para dentro:
 
 ```
 src/
@@ -76,10 +76,10 @@ yarn ios
 
 Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data/sources/responsaveis.json)):
 
-| Responsável        | CPF              | Senha    | Alunos |
-| ------------------ | ---------------- | -------- | ------ |
-| dois alunos        | `969.294.560-04` | `123456` | 2      |
-| um aluno           | `508.795.670-07` | `987654` | 1      |
+| Responsável | CPF              | Senha    | Alunos |
+| ----------- | ---------------- | -------- | ------ |
+| dois alunos | `969.294.560-04` | `123456` | 2      |
+| um aluno    | `508.795.670-07` | `987654` | 1      |
 
 ## Funcionalidades
 

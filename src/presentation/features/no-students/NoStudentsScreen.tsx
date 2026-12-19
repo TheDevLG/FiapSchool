@@ -44,7 +44,11 @@ export function NoStudentsScreen() {
         </Text>
       </Animated.View>
 
-      <Box flex={1} alignItems="center" justifyContent="center" paddingHorizontal="xl">
+      <Box
+        flex={1}
+        alignItems="center"
+        justifyContent="center"
+        paddingHorizontal="xl">
         <Animated.View entering={enterUp(1)}>
           <Text variant="screenTitle" textAlign="center">
             {strings.noStudents.title}

@@ -26,7 +26,7 @@ export function useReportView(): ReportView {
 
   const yearOptions = useMemo<DropdownOption[]>(
     () =>
-      reportCards.map((card) => ({
+      reportCards.map(card => ({
         key: card.year,
         label: `${card.className} - ${card.year}`,
       })),
@@ -35,12 +35,12 @@ export function useReportView(): ReportView {
 
   // Defaults to the most recent report card until a year is picked.
   const selectedCard =
-    reportCards.find((card) => card.year === storedYear) ?? reportCards[0];
+    reportCards.find(card => card.year === storedYear) ?? reportCards[0];
 
   return {
     yearOptions,
     selectedYear: selectedCard?.year ?? '',
-    selectYear: (year) => dispatch(setSelectedYear(year)),
+    selectYear: year => dispatch(setSelectedYear(year)),
     terms: selectedCard?.terms ?? [],
   };
 }

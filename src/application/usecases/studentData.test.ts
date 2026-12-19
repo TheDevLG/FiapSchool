@@ -7,7 +7,10 @@ import { getAvailableReportYears, getReportCard } from './getReportCard';
 let rafael: Student;
 
 beforeAll(async () => {
-  const guardian = await createJsonGuardianRepository().authenticate('96929456004', '123456');
+  const guardian = await createJsonGuardianRepository().authenticate(
+    '96929456004',
+    '123456',
+  );
   rafael = guardian!.students[0]!;
 });
 

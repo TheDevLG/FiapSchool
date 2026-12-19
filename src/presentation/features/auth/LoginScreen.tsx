@@ -4,7 +4,7 @@ import Reanimated from 'react-native-reanimated';
 
 import { Button, Screen } from '@/presentation/components';
 import { useKeyboardLift } from '@/presentation/hooks';
-import { Text, enterDown, enterUp } from '@/presentation/theme';
+import { Text, enterDown, enterUp, exitUp, theme } from '@/presentation/theme';
 import {
   login,
   resetStatus,
@@ -38,17 +38,19 @@ export function LoginScreen() {
 
   // Only flag an invalid CPF once it is fully typed, to avoid nagging mid-entry.
   const cpfComplete = cpf.length === CPF_MASK_LENGTH;
-  const errorMessage =
-    cpfComplete && !isValidCpf(cpf)
-      ? strings.login.invalidCpf
-      : status === 'error'
-        ? strings.login.invalidCredentials
-        : null;
+  const cpfFormatError = cpfComplete && !isValidCpf(cpf);
+  const errorMessage = cpfFormatError
+    ? strings.login.invalidCpf
+    : status === 'error'
+    ? strings.login.invalidCredentials
+    : null;
   const canSubmit = isValidCpf(cpf) && password.length > 0;
 
-  // Consumes `errorMessage`, so it follows the derived values (data dependency).
+  // Only the CPF-format error reserves lift: it appears while the keyboard
+  // stays open, so the content must rise to keep it visible. The credentials
+  // error appears on submit, which dismisses the keyboard and frees that space.
   const { translateY, fieldRef, onFieldLayout } = useKeyboardLift({
-    extraBottomSpace: errorMessage ? ERROR_BLOCK_HEIGHT : 0,
+    extraBottomSpace: cpfFormatError ? ERROR_BLOCK_HEIGHT : 0,
   });
 
   const clearErrorOnEdit = () => {
@@ -93,7 +95,10 @@ export function LoginScreen() {
             onSubmitEditing={() => passwordRef.current?.focus()}
           />
 
-          <View ref={fieldRef} onLayout={onFieldLayout} style={styles.secondField}>
+          <View
+            ref={fieldRef}
+            onLayout={onFieldLayout}
+            style={styles.secondField}>
             <LabeledField
               ref={passwordRef}
               label={strings.login.passwordLabel}
@@ -106,13 +111,20 @@ export function LoginScreen() {
           </View>
 
           {errorMessage ? (
-            <Text
-              variant="bodyMedium"
-              color="primary"
-              textAlign="center"
-              style={styles.error}>
-              {errorMessage}
-            </Text>
+            // The credentials error clears while it sits behind the keyboard, so
+            // easing its exit would only flash a sliver above the keyboard. Only
+            // the CPF error, which is lifted into view, is worth animating out.
+            <Reanimated.View
+              entering={enterDown(0)}
+              exiting={cpfFormatError ? exitUp() : undefined}>
+              <Text
+                variant="bodyMedium"
+                color="primary"
+                textAlign="center"
+                style={styles.error}>
+                {errorMessage}
+              </Text>
+            </Reanimated.View>
           ) : null}
         </Reanimated.View>
       </Animated.View>
@@ -145,6 +157,6 @@ const styles = StyleSheet.create({
     marginTop: 40,
   },
   error: {
-    marginTop: 32,
+    marginTop: theme.spacing.xxl,
   },
 });

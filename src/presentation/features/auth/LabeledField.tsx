@@ -1,9 +1,11 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { StyleSheet, TextInput } from 'react-native';
 import { useTheme } from '@shopify/restyle';
 
-import { Box, Text } from '@/presentation/theme';
+import { Box, Text, theme } from '@/presentation/theme';
 import type { Theme } from '@/presentation/theme';
+
+const REVEAL_DURATION = 700;
 
 type LabeledFieldProps = {
   label: string;
@@ -20,43 +22,87 @@ type LabeledFieldProps = {
 export const LabeledField = React.forwardRef<
   React.ComponentRef<typeof TextInput>,
   LabeledFieldProps
->(
-  function LabeledFieldInput(
-    {
-      label,
-      value,
-      onChangeText,
-      mask = false,
-      keyboardType = 'default',
-      maxLength,
-      returnKeyType,
-      onSubmitEditing,
-      keepKeyboardOnSubmit = false,
+>(function LabeledFieldInput(
+  {
+    label,
+    value,
+    onChangeText,
+    mask = false,
+    keyboardType = 'default',
+    maxLength,
+    returnKeyType,
+    onSubmitEditing,
+    keepKeyboardOnSubmit = false,
+  },
+  ref,
+) {
+  const appTheme = useTheme<Theme>();
+  const [revealLast, setRevealLast] = useState(false);
+  const revealTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const isFilled = value.length > 0;
+
+  useEffect(
+    () => () => {
+      if (revealTimer.current) {
+        clearTimeout(revealTimer.current);
+      }
     },
-    ref,
-  ) {
-    const appTheme = useTheme<Theme>();
-    const isFilled = value.length > 0;
-    const displayedValue = mask ? '*'.repeat(value.length) : value;
+    [],
+  );
 
-    // The field shows asterisks, so only the newly typed tail is a real
-    // character; a shorter string means a deletion.
-    const handleChange = (next: string) => {
-      if (!mask) {
-        onChangeText(next);
-        return;
-      }
-      if (next.length > value.length) {
-        onChangeText(value + next.slice(value.length));
-      } else {
-        onChangeText(value.slice(0, next.length));
-      }
-    };
+  const stopReveal = () => {
+    if (revealTimer.current) {
+      clearTimeout(revealTimer.current);
+      revealTimer.current = null;
+    }
+    setRevealLast(false);
+  };
 
-    return (
-      <Box>
-        <Text variant="fieldLabel" textAlign="center">
-          {label}
+  // The field shows asterisks, so only the newly typed tail is a real
+  // character; a shorter string means a deletion. A new character is revealed
+  // briefly before masking, so the transition reads as intentional; deleting
+  // or leaving the field masks at once.
+  const handleChange = (next: string) => {
+    if (!mask) {
+      onChangeText(next);
+      return;
+    }
+    if (next.length > value.length) {
+      onChangeText(value + next.slice(value.length));
+      if (revealTimer.current) {
+        clearTimeout(revealTimer.current);
+      }
+      setRevealLast(true);
+      revealTimer.current = setTimeout(
+        () => setRevealLast(false),
+        REVEAL_DURATION,
+      );
+    } else {
+      onChangeText(value.slice(0, next.length));
+      stopReveal();
+    }
+  };
+
+  const maskedValue =
+    revealLast && value.length > 0
+      ? `${'*'.repeat(value.length - 1)}${value[value.length - 1]}`
+      : '*'.repeat(value.length);
+  const displayedValue = mask ? maskedValue : value;
+
+  return (
+    <Box>
+      <Text variant="fieldLabel" textAlign="center">
+        {label}
+      </Text>
+      {/* The input's own text is transparent and a Text mirror renders the
+            masked value on top, so the native field never paints a real
+            character — not even for a frame while masking catches up. */}
+      <Box style={styles.field}>
+        <Text
+          style={[styles.text, { color: appTheme.colors.textPrimary }]}
+          numberOfLines={1}>
+          {displayedValue}
         </Text>
         <TextInput
           ref={ref}
@@ -66,6 +112,7 @@ export const LabeledField = React.forwardRef<
           maxLength={maxLength}
           returnKeyType={returnKeyType}
           onSubmitEditing={onSubmitEditing}
+          onBlur={stopReveal}
           submitBehavior={keepKeyboardOnSubmit ? 'submit' : 'blurAndSubmit'}
           autoCapitalize="none"
           autoCorrect={false}
@@ -73,22 +120,33 @@ export const LabeledField = React.forwardRef<
           spellCheck={false}
           textAlign="center"
           selectionColor={appTheme.colors.primary}
-          style={[styles.input, { color: appTheme.colors.textPrimary }]}
+          style={[StyleSheet.absoluteFill, styles.text, styles.hiddenText]}
         />
-        <Box height={1} backgroundColor={isFilled ? 'textPrimary' : 'inputLine'} />
       </Box>
-    );
-  },
-);
+      <Box
+        height={1}
+        backgroundColor={isFilled ? 'textPrimary' : 'inputLine'}
+      />
+    </Box>
+  );
+});
 
 const styles = StyleSheet.create({
-  input: {
+  field: {
+    height: 44,
+    marginTop: 25,
+    marginBottom: theme.spacing.s,
+    justifyContent: 'center',
+  },
+  text: {
     fontFamily: 'Montserrat-Regular',
     fontSize: 32,
     lineHeight: 39,
-    height: 44,
     paddingVertical: 0,
-    marginTop: 25,
-    marginBottom: 8,
+    textAlign: 'center',
+    textAlignVertical: 'center',
+  },
+  hiddenText: {
+    color: 'transparent',
   },
 });

@@ -18,9 +18,7 @@ const renderTabBar = (props: BottomTabBarProps) => <CustomTabBar {...props} />;
 
 export function AppTabs() {
   return (
-    <Tab.Navigator
-      screenOptions={{ headerShown: false }}
-      tabBar={renderTabBar}>
+    <Tab.Navigator screenOptions={{ headerShown: false }} tabBar={renderTabBar}>
       <Tab.Screen name="Schedule" component={ClassesScreen} />
       <Tab.Screen name="Report" component={ReportScreen} />
     </Tab.Navigator>

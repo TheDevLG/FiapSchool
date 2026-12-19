@@ -35,7 +35,7 @@ yarn test:coverage    # relatório HTML em coverage/lcov-report/index.html
 - **TypeScript `strict`**, sem `any`. Nomes explicativos (sem variáveis de 1–3
   letras). Imports por **alias** `@/...`.
 - **Comentários:** evitar. O código e os nomes se explicam. Comentar só o que o
-  código não consegue dizer: o *porquê* de uma decisão não óbvia, um workaround,
+  código não consegue dizer: o _porquê_ de uma decisão não óbvia, um workaround,
   uma referência externa (ex.: `inconsistencias.json`) ou uma invariante sutil.
   Nada de banners de seção, JSDoc redundante ou comentário que repita o nome.
 - **Pixel-perfect:** valores vêm de tokens do tema (nunca números soltos).
@@ -65,14 +65,14 @@ para arquivo próprio (não ficam aninhados na tela).
 9. Guards (early returns)
 10. `return` (JSX)
 
-> É um *default*. Quando há dependência real de dados — um hook/efeito que
+> É um _default_. Quando há dependência real de dados — um hook/efeito que
 > consome um valor derivado — a dependência ganha e o consumidor vem logo após
 > o derivado (ex.: `useKeyboardLift` consome `errorMessage` no Login).
 
 **Extrair vs. inline:** extrair quando isola uma primitiva de UI reutilizável
 (`LabeledField`) ou mecânica intrincada atrás de uma intenção nomeada
 (`useKeyboardLift`, em `src/presentation/hooks/`). Não extrair por extrair: a
-lógica de form que *é* a própria tela fica inline. Hook utilitário de UI →
+lógica de form que _é_ a própria tela fica inline. Hook utilitário de UI →
 `presentation/hooks/`; componente usado por uma só feature → co-localizado na
 feature, promovido a `components/` só quando um segundo consumidor aparecer.
 

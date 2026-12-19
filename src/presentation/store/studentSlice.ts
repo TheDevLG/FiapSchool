@@ -1,4 +1,8 @@
-import { createSelector, createSlice, type PayloadAction } from '@reduxjs/toolkit';
+import {
+  createSelector,
+  createSlice,
+  type PayloadAction,
+} from '@reduxjs/toolkit';
 
 import type { Student } from '@/domain';
 
@@ -33,7 +37,8 @@ const studentSlice = createSlice({
         // With a single student there is nothing to choose, so pre-select it and
         // skip the picker. With more than one, leave it unset so the picker opens.
         const { students } = action.payload;
-        state.selectedRm = students.length === 1 ? (students[0]?.rm ?? null) : null;
+        state.selectedRm =
+          students.length === 1 ? students[0]?.rm ?? null : null;
         state.selectedYear = null;
       })
       .addCase(logout, state => {

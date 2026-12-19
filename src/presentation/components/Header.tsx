@@ -1,7 +1,7 @@
 import React from 'react';
 import { Image, StyleSheet } from 'react-native';
 
-import { Box, Text } from '@/presentation/theme';
+import { Box, Text, theme } from '@/presentation/theme';
 import {
   logout,
   selectGuardian,
@@ -74,6 +74,6 @@ export function Header({ onSwitchProfile }: HeaderProps) {
 
 const styles = StyleSheet.create({
   logo: { width: 100, height: 16 },
-  actions: { gap: 24 },
+  actions: { gap: theme.spacing.xl },
   studentName: { marginTop: 36 },
 });

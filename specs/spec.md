@@ -27,6 +27,7 @@ SubjectGrade { name; grade: number|null; absences: number|null }
 ## 3. Telas e critérios de aceite
 
 ### 3.1 Login (não autenticada)
+
 - Logo FIAP, campos **CPF** e **SENHA** (ambos centralizados, input de linha).
 - CPF com **máscara `XXX.XXX.XXX-XX`**; comparação feita com dígitos crus.
 - Botão **FAZER LOGIN** colado ao rodapé, largura total: **desabilitado** até os
@@ -39,21 +40,25 @@ SubjectGrade { name; grade: number|null; absences: number|null }
 - **Sessão persistente:** reabrir o app autenticado abre direto em Aulas.
 
 ### 3.2 Cabeçalho (todas as telas autenticadas)
+
 - Barra de ações: logo; **TROCAR PERFIL** (só se > 1 aluno); **SAIR** (logout).
 - "Olá, **NOME DO RESPONSÁVEL**" (primeiro nome, uppercase).
 - Nome do aluno (uppercase) + linha `{turma} - RM {rm} - {período}`.
 
 ### 3.3 Rodapé (tab bar)
+
 - Navegação **AGENDA ↔ BOLETIM**. Aba ativa na cor primária.
 - A tela de seleção de aluno **não** faz parte do rodapé.
 
 ### 3.4 Aulas / AGENDA
+
 - **Dropdown** de dia (semana 16–22/03/2025); abre por padrão em
   **17/03, segunda-feira** (primeiro dia útil, conforme Figma).
 - Lista: **horário** (início–fim) + **disciplina**, com marcador.
 - **Dia sem aula** → estado vazio: imagem + "Sem aulas neste dia".
 
 ### 3.5 Boletim / BOLETIM
+
 - **Dropdown de ano/turma** (`7EF - 2025`, e `6EF - 2024` quando existir).
 - **Acordeão de trimestre** → **acordeão de disciplina** → `Nota:` e `Faltas:`.
 - Trimestre/disciplina **não avaliados** (`null`) exibem `-`.
@@ -63,6 +68,7 @@ SubjectGrade { name; grade: number|null; absences: number|null }
   tem 2024 completo).
 
 ### 3.6 Seleção de aluno (secundária)
+
 - Só quando o responsável tem **> 1 aluno**.
 - Cabeçalho **FECHAR ✕**; título "Escolha o perfil que você quer visualizar".
 - Cards com nome completo, `{turma} - RM {rm} - {período}`; selecionado com
@@ -89,17 +95,17 @@ SubjectGrade { name; grade: number|null; absences: number|null }
 
 ## 6. Rastreabilidade (enunciado → onde é atendido)
 
-| Requisito do enunciado | Atendido em |
-|---|---|
-| Login CPF+senha, máscara, erro | §3.1 |
-| Sem recuperação/cadastro | §3.1 |
-| Sessão persistente | §3.1 + redux-persist/MMKV (`plan.md`) |
-| Cabeçalho (responsável + aluno + trocar + sair) | §3.2 |
-| Rodapé Aulas/Boletim | §3.3 |
-| Aulas do dia + horários + navegação de dias | §3.4 |
-| Boletim 2025, só T1 avaliado, ano/turma/trimestres | §3.5 |
-| Bônus anos anteriores | §3.5 |
-| Seleção de aluno (fora do rodapé, volta à tela anterior) | §3.6 |
-| Animações em todas as telas | `plan.md` §Animações |
-| iOS + Android | `plan.md` §Plataformas |
-| SDD + arquivos de IA no repo | `AGENTS.md`, `.claude/`, `specs/` |
+| Requisito do enunciado                                   | Atendido em                           |
+| -------------------------------------------------------- | ------------------------------------- |
+| Login CPF+senha, máscara, erro                           | §3.1                                  |
+| Sem recuperação/cadastro                                 | §3.1                                  |
+| Sessão persistente                                       | §3.1 + redux-persist/MMKV (`plan.md`) |
+| Cabeçalho (responsável + aluno + trocar + sair)          | §3.2                                  |
+| Rodapé Aulas/Boletim                                     | §3.3                                  |
+| Aulas do dia + horários + navegação de dias              | §3.4                                  |
+| Boletim 2025, só T1 avaliado, ano/turma/trimestres       | §3.5                                  |
+| Bônus anos anteriores                                    | §3.5                                  |
+| Seleção de aluno (fora do rodapé, volta à tela anterior) | §3.6                                  |
+| Animações em todas as telas                              | `plan.md` §Animações                  |
+| iOS + Android                                            | `plan.md` §Plataformas                |
+| SDD + arquivos de IA no repo                             | `AGENTS.md`, `.claude/`, `specs/`     |

@@ -12,7 +12,9 @@ describe('formatScheduleDate', () => {
 
   it('is timezone-stable (parses as a UTC calendar date)', () => {
     // A late-day ISO date must not roll back to the previous weekday.
-    expect(formatScheduleDate('2025-12-01')).toBe('1 de dezembro, segunda-feira');
+    expect(formatScheduleDate('2025-12-01')).toBe(
+      '1 de dezembro, segunda-feira',
+    );
   });
 });
 
