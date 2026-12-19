@@ -77,7 +77,11 @@ export function Dropdown({
 
   return (
     <Box zIndex="overlay" style={styles.root}>
-      <Pressable onPress={toggle}>
+      <Pressable
+        onPress={toggle}
+        accessibilityRole="button"
+        accessibilityLabel={selectedLabel}
+        accessibilityState={{ expanded: open }}>
         <Box
           flexDirection="row"
           alignItems="center"
@@ -95,7 +99,12 @@ export function Dropdown({
 
       {open ? (
         <>
-          <Pressable style={styles.backdrop} onPress={close} />
+          <Pressable
+            style={styles.backdrop}
+            onPress={close}
+            accessibilityElementsHidden
+            importantForAccessibility="no"
+          />
           <Animated.View style={[styles.panel, panelStyle]}>
             <Box
               backgroundColor="surface"
@@ -105,7 +114,9 @@ export function Dropdown({
               {options.map((option, index) => (
                 <Pressable
                   key={option.key}
-                  onPress={() => handleSelect(option.key)}>
+                  onPress={() => handleSelect(option.key)}
+                  accessibilityRole="menuitem"
+                  accessibilityState={{ selected: option.key === selectedKey }}>
                   <Text
                     variant="body"
                     style={index > 0 ? styles.optionSpacing : undefined}>
