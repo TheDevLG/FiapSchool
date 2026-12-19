@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
@@ -9,9 +9,12 @@ import { KeyboardProvider } from 'react-native-keyboard-controller';
 
 import { theme } from '@/presentation/theme';
 import { RootNavigator } from '@/presentation/navigation';
+import { SplashScreen } from '@/presentation/features/splash';
 import { persistor, store } from '@/presentation/store';
 
 export default function App() {
+  const [splashDone, setSplashDone] = useState(false);
+
   return (
     <GestureHandlerRootView style={styles.root}>
       <Provider store={store}>
@@ -20,6 +23,9 @@ export default function App() {
             <SafeAreaProvider>
               <ThemeProvider theme={theme}>
                 <RootNavigator />
+                {splashDone ? null : (
+                  <SplashScreen onFinish={() => setSplashDone(true)} />
+                )}
               </ThemeProvider>
             </SafeAreaProvider>
           </KeyboardProvider>

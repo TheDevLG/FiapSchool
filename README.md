@@ -1,113 +1,90 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# FIAP School
 
-# Getting Started
+App React Native (CLI) em que **responsáveis** acompanham a **agenda de aulas** e o
+**boletim** de seus alunos. Login por **CPF + senha**, troca de perfil quando o
+responsável tem mais de um aluno, e um visual **pixel-perfect** a partir do Figma.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+Projeto desenvolvido sob **Spec-Driven Development** — a especificação vive em
+[`specs/`](specs/) (`constitution.md` → `spec.md` → `plan.md` → `tasks.md`).
 
-## Step 1: Start Metro
+## Stack
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+- **React Native 0.89** (CLI) + **React 19**, New Architecture (Fabric/bridgeless, Hermes)
+- **TypeScript** em modo `strict` (sem `any`), imports por alias `@/…`
+- **Redux Toolkit** + **redux-persist** sobre **react-native-mmkv** (persistência da sessão)
+- **@shopify/restyle** (tema e componentes `Box`/`Text` tipados por token)
+- **React Navigation** (native-stack + bottom-tabs)
+- **Reanimated** para animação em todas as telas (apenas `transform`/`opacity`)
+- **Jest** + React Native Testing Library
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+## Arquitetura
 
-```sh
-# Using npm
-npm start
+Clean Architecture *light*, com dependências apontando sempre para dentro:
 
-# OR using Yarn
-yarn start
+```
+src/
+  domain/        entidades e interfaces de repositório (sem dependências de framework)
+  data/          datasource JSON, DTOs, mappers, repositórios, storage (MMKV)
+  application/   casos de uso (ex.: autenticar responsável)
+  presentation/  UI: telas por feature, componentes, navegação, store, tema
+  shared/        strings (pt-BR) e utilitários puros (datas, notas)
 ```
 
-## Step 2: Build and run your app
+Regras de ouro: a UI **nunca** lê o JSON direto — sempre via interface de repositório;
+o CPF é comparado **sem máscara**; todo texto de interface fica centralizado em
+[`src/shared/strings`](src/shared/strings/pt-BR.ts).
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+## Como rodar
 
-### Android
+> **Plataforma de desenvolvimento/validação:** Android. iOS é escrito de forma
+> compatível, mas só compila no macOS (ver [`specs/plan.md`](specs/plan.md) §8).
 
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
+```bash
+yarn install
+yarn start            # Metro
+yarn android          # emulador/dispositivo Android
+yarn ios              # apenas macOS (cd ios && pod install antes, se aplicável)
 ```
 
-### iOS
+Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data/sources/responsaveis.json)):
 
-New apps use Swift Package Manager (SPM) for iOS dependencies. `init` sets this up for you, so you do not need CocoaPods or `pod install`.
+| Responsável        | CPF              | Senha    | Alunos |
+| ------------------ | ---------------- | -------- | ------ |
+| dois alunos        | `969.294.560-04` | `123456` | 2      |
+| um aluno           | `508.795.670-07` | `987654` | 1      |
 
-```sh
-# Using npm
-npm run ios
+## Funcionalidades
 
-# OR using Yarn
-yarn ios
+- **Login** por CPF + senha, com validação de CPF e sessão persistida entre aberturas.
+- **Splash** animado na abertura (logo com fade/scale).
+- **Seleção de perfil** quando há mais de um aluno (modal) — forçada na primeira vez.
+- **Agenda**: dropdown de dia da semana (padrão segunda-feira) e lista de aulas com
+  horário e disciplina; estado vazio para dias sem aula.
+- **Boletim**: dropdown de ano/turma e acordeões de trimestre → disciplina, com nota e
+  faltas (traço quando ainda não avaliado).
+- **Sem alunos vinculados**: tela dedicada em vez de uma lista vazia.
+- Animação de entrada escalonada e acessibilidade (papéis/estados para leitores de tela).
+
+## Qualidade
+
+```bash
+yarn typecheck        # tsc --noEmit
+yarn lint             # ESLint
+yarn test             # Jest (9 suítes, 45 testes)
+yarn test:coverage    # relatório HTML em coverage/lcov-report/index.html
 ```
 
-When you add or remove a native library, the next iOS build picks up the change. To refresh the Swift Package Manager setup by hand, run:
+Cobertura de testes concentrada no núcleo de lógica (casos de uso, mappers, slices do
+Redux e utilitários de data/nota) — as camadas onde um bug passaria despercebido.
 
-```sh
-npx react-native spm update
-```
+## Fonte de design
 
-If `init` printed a warning that the Swift Package Manager setup failed, run this command in the project folder, then try again:
+Export do Figma em `_design-export/` (fora do app, não versionado): tokens, specs por
+tela, resoluções de divergência de pixel (`inconsistencias.json`), ícones e PNGs de
+referência de cada estado. Os tokens do tema derivam desse export.
 
-```sh
-npx react-native spm add --deintegrate
-```
+## Convenções
 
-#### Using CocoaPods instead
-
-To create a new app with CocoaPods, add `--skip-spm` to the `init` command:
-
-```sh
-npx @react-native-community/cli@latest init MyApp --skip-spm
-```
-
-To switch an existing app from Swift Package Manager to CocoaPods, run:
-
-```sh
-npx react-native spm deinit
-bundle install
-cd ios && bundle exec pod install
-```
-
-With CocoaPods, run `bundle exec pod install` again each time you update your native dependencies. For more information, see the [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Detalhadas em [`AGENTS.md`](AGENTS.md) e [`specs/constitution.md`](specs/constitution.md):
+código, comentários e commits em **inglês**; UI em **pt-BR**; Conventional Commits;
+valores de layout sempre a partir de tokens do tema.

@@ -19,6 +19,11 @@ export const strings = {
     close: 'FECHAR',
     title: 'Escolha o perfil \nque você quer visualizar',
   },
+  noStudents: {
+    title: 'Nenhum aluno vinculado',
+    message:
+      'Não encontramos alunos vinculados a este perfil.\nFale com a secretaria da escola.',
+  },
   classes: {
     emptyDay: 'Sem aulas neste dia',
   },

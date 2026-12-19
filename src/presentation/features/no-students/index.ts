@@ -1,0 +1,1 @@
+export { NoStudentsScreen } from './NoStudentsScreen';
