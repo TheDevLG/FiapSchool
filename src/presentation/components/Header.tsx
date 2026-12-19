@@ -27,7 +27,7 @@ export function Header({ onSwitchProfile }: HeaderProps) {
   const hasMultipleStudents = useAppSelector(selectHasMultipleStudents);
 
   const studentInfo = student
-    ? `${student.className} - RM ${student.rm} - ${student.period}`
+    ? strings.common.studentInfo(student.className, student.rm, student.period)
     : '';
 
   return (
@@ -56,7 +56,7 @@ export function Header({ onSwitchProfile }: HeaderProps) {
       </Box>
 
       <Text variant="greeting" textAlign="center" marginTop="ml">
-        Olá,{' '}
+        {strings.common.greeting}{' '}
         <Text variant="greetingStrong">
           {guardian?.firstName.toUpperCase()}
         </Text>
