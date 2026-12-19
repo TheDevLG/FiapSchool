@@ -85,10 +85,10 @@ src/
 
 ## 8. Plataformas
 
-- **Android:** ambiente de desenvolvimento e validação (JDK 17 + SDK ok aqui).
-- **iOS:** código escrito **iOS-correto** (sem API só-Android; Pods/Info.plist
-  configurados), mas **não compilável no Windows**. README documenta
-  `pod install` e run no macOS. Validação final de iOS é no Mac do avaliador.
+- **Android:** JDK 17 + Android SDK.
+- **iOS:** macOS com Xcode e CocoaPods (`bundle exec pod install` em `ios/`).
+  Código escrito **iOS-correto** (sem API só-Android; Pods/Info.plist
+  configurados). Passo a passo completo no `README.md`.
 
 ## 9. Decisões e trade-offs
 

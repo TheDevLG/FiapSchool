@@ -14,8 +14,8 @@ de seus alunos. Desenvolvido sob **Spec-Driven Development** — leia, nesta ord
 
 ```bash
 yarn install
-yarn android          # emulador/dispositivo Android (ambiente suportado aqui)
-yarn ios              # apenas macOS (cd ios && pod install antes)
+yarn android          # emulador/dispositivo Android
+yarn ios              # simulador/dispositivo iOS (macOS; `pod install` em ios/ antes)
 yarn start            # Metro
 yarn lint             # ESLint
 yarn typecheck        # tsc --noEmit
@@ -23,8 +23,8 @@ yarn test             # Jest
 yarn test:coverage    # relatório HTML em coverage/lcov-report/index.html
 ```
 
-> **Plataformas:** Android é o ambiente de desenvolvimento/validação. iOS é
-> escrito de forma compatível, mas só compila no macOS (ver `specs/plan.md` §8).
+> **Plataformas:** Android e iOS suportados. iOS requer macOS com Xcode e CocoaPods
+> (padrão do React Native) — passo a passo completo no `README.md` (ver `specs/plan.md` §8).
 
 ## Convenções (resumo; detalhes em `specs/constitution.md`)
 
