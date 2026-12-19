@@ -64,7 +64,7 @@ export function ClassesScreen() {
 
 const styles = StyleSheet.create({
   title: { marginTop: 64 },
-  content: { marginHorizontal: 24, marginTop: 32 },
+  content: { marginHorizontal: 24, marginTop: 16 },
   // The entering-animation wrapper must out-rank the list so the dropdown's
   // overlay panel floats above it (zIndex only orders siblings of one parent).
   dropdownLayer: { zIndex: theme.zIndices.overlay },
