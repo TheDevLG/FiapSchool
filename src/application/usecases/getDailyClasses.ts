@@ -1,13 +1,13 @@
-import type { ClassSession, Student } from '@/domain';
+import type { ClassSession, ScheduleDay } from '@/domain';
 
 export function getDailyClasses(
-  student: Student,
+  schedule: ScheduleDay[],
   date: string,
 ): ClassSession[] {
-  const day = student.schedule.find(scheduleDay => scheduleDay.date === date);
+  const day = schedule.find(scheduleDay => scheduleDay.date === date);
   return day ? day.classes : [];
 }
 
-export function getScheduleDates(student: Student): string[] {
-  return student.schedule.map(day => day.date);
+export function getScheduleDates(schedule: ScheduleDay[]): string[] {
+  return schedule.map(day => day.date);
 }

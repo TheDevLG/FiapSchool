@@ -31,6 +31,10 @@ function mapScheduleDay(dto: AgendaDiaDto): ScheduleDay {
   return { date: dto.dia, classes: dto.aulas.map(mapClassSession) };
 }
 
+export function mapSchedule(dtos: AgendaDiaDto[]): ScheduleDay[] {
+  return dtos.map(mapScheduleDay);
+}
+
 function mapSubjectGrade(dto: DisciplinaDto): SubjectGrade {
   return { name: dto.nome, grade: dto.nota, absences: dto.faltas };
 }
@@ -50,6 +54,10 @@ function mapReportCard(dto: BoletimAnoDto): ReportCard {
   };
 }
 
+export function mapReportCards(dtos: BoletimAnoDto[]): ReportCard[] {
+  return dtos.map(mapReportCard);
+}
+
 function mapStudent(dto: AlunoDto): Student {
   return {
     rm: dto.rm,
@@ -57,8 +65,6 @@ function mapStudent(dto: AlunoDto): Student {
     period: dto.periodo,
     firstName: dto.primeiroNome,
     lastName: dto.sobrenome,
-    schedule: dto.agenda.map(mapScheduleDay),
-    reportCards: dto.boletim.map(mapReportCard),
   };
 }
 

@@ -4,7 +4,12 @@ import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 
-import { Dropdown, Header, Screen } from '@/presentation/components';
+import {
+  AsyncContent,
+  Dropdown,
+  Header,
+  Screen,
+} from '@/presentation/components';
 import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { RootStackParamList } from '@/presentation/navigation/types';
 import { strings } from '@/shared/strings/pt-BR';
@@ -15,7 +20,8 @@ import { useReportView } from './useReportView';
 export function ReportScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
-  const { yearOptions, selectedYear, selectYear, terms } = useReportView();
+  const { status, retry, yearOptions, selectedYear, selectYear, terms } =
+    useReportView();
 
   return (
     <Screen edges={['top']}>
@@ -28,23 +34,25 @@ export function ReportScreen() {
       </Animated.View>
 
       <Box flex={1} style={styles.content}>
-        <Animated.View entering={enterUp(1)} style={styles.dropdownLayer}>
-          <Dropdown
-            options={yearOptions}
-            selectedKey={selectedYear}
-            onSelect={selectYear}
-            paddingHorizontal="m"
-          />
-        </Animated.View>
+        <AsyncContent status={status} onRetry={retry}>
+          <Animated.View entering={enterUp(1)} style={styles.dropdownLayer}>
+            <Dropdown
+              options={yearOptions}
+              selectedKey={selectedYear}
+              onSelect={selectYear}
+              paddingHorizontal="m"
+            />
+          </Animated.View>
 
-        <ScrollView
-          style={styles.terms}
-          contentContainerStyle={styles.termsContent}
-          showsVerticalScrollIndicator={false}>
-          {terms.map((term, index) => (
-            <TermAccordion key={term.number} term={term} index={index} />
-          ))}
-        </ScrollView>
+          <ScrollView
+            style={styles.terms}
+            contentContainerStyle={styles.termsContent}
+            showsVerticalScrollIndicator={false}>
+            {terms.map((term, index) => (
+              <TermAccordion key={term.number} term={term} index={index} />
+            ))}
+          </ScrollView>
+        </AsyncContent>
       </Box>
     </Screen>
   );

@@ -89,6 +89,9 @@ SubjectGrade { name; grade: number|null; absences: number|null }
 ## 5. Estados de erro / vazio
 
 - Login inválido (mensagem primária).
+- **Carregamento de agenda/boletim:** spinner enquanto busca; em caso de falha,
+  mensagem + **TENTAR NOVAMENTE**. Caminho pronto para a fonte HTTP (nível 2);
+  inerte com o JSON local, que não falha.
 - Dia sem aulas (estado vazio ilustrado).
 - Responsável sem alunos (cenário defensivo sugerido pelo enunciado).
 - Ano/trimestre sem notas (valores "-").

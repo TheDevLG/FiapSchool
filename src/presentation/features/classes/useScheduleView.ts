@@ -1,11 +1,20 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 import type { DropdownOption } from '@/presentation/components';
-import { selectSelectedStudent, useAppSelector } from '@/presentation/store';
+import {
+  fetchSchedule,
+  selectScheduleState,
+  selectSelectedStudent,
+  useAppDispatch,
+  useAppSelector,
+  type AsyncStatus,
+} from '@/presentation/store';
 import type { ClassSession } from '@/domain/entities';
 import { formatScheduleDate, isMonday } from '@/shared/utils/date';
 
 type ScheduleView = {
+  status: AsyncStatus;
+  retry: () => void;
   dayOptions: DropdownOption[];
   selectedDate: string;
   selectDate: (date: string) => void;
@@ -13,8 +22,21 @@ type ScheduleView = {
 };
 
 export function useScheduleView(): ScheduleView {
+  const dispatch = useAppDispatch();
   const student = useAppSelector(selectSelectedStudent);
-  const schedule = useMemo(() => student?.schedule ?? [], [student]);
+  const { status, data: schedule } = useAppSelector(selectScheduleState);
+
+  const studentRm = student?.rm ?? null;
+
+  const [selectedDate, setSelectedDate] = useState('');
+
+  useEffect(() => {
+    if (studentRm !== null) {
+      dispatch(fetchSchedule(studentRm));
+      // A new student's schedule has different days; fall back to the default.
+      setSelectedDate('');
+    }
+  }, [dispatch, studentRm]);
 
   const dayOptions = useMemo<DropdownOption[]>(
     () =>
@@ -29,13 +51,17 @@ export function useScheduleView(): ScheduleView {
   const defaultDate =
     schedule.find(day => isMonday(day.date))?.date ?? schedule[0]?.date ?? '';
 
-  const [selectedDate, setSelectedDate] = useState(defaultDate);
-
   const selectedDay =
     schedule.find(day => day.date === selectedDate) ??
     schedule.find(day => day.date === defaultDate);
 
   return {
+    status,
+    retry: () => {
+      if (studentRm !== null) {
+        dispatch(fetchSchedule(studentRm));
+      }
+    },
     dayOptions,
     selectedDate: selectedDay?.date ?? '',
     selectDate: setSelectedDate,

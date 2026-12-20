@@ -34,8 +34,6 @@ export type Student = {
   period: string;
   firstName: string;
   lastName: string;
-  schedule: ScheduleDay[];
-  reportCards: ReportCard[];
 };
 
 export type Guardian = {

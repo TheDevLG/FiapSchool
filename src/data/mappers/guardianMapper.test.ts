@@ -1,6 +1,6 @@
 import type { ResponsavelDto } from '@/data/dto/responsaveisDto';
 
-import { mapGuardian } from './guardianMapper';
+import { mapGuardian, mapReportCards, mapSchedule } from './guardianMapper';
 
 const dto: ResponsavelDto = {
   id: 1,
@@ -43,9 +43,11 @@ const dto: ResponsavelDto = {
   ],
 };
 
-describe('mapGuardian', () => {
+describe('guardianMapper', () => {
   const guardian = mapGuardian(dto);
-  const student = guardian.students[0]!;
+  const student = dto.alunos[0]!;
+  const schedule = mapSchedule(student.agenda);
+  const reportCards = mapReportCards(student.boletim);
 
   it('maps guardian fields and drops the password', () => {
     expect(guardian.firstName).toBe('Gustavo');
@@ -53,8 +55,13 @@ describe('mapGuardian', () => {
     expect(guardian).not.toHaveProperty('password');
   });
 
+  it('keeps the student identity free of schedule and report data', () => {
+    expect(guardian.students[0]).not.toHaveProperty('schedule');
+    expect(guardian.students[0]).not.toHaveProperty('reportCards');
+  });
+
   it('splits "horario" into start and end time', () => {
-    expect(student.schedule[1]!.classes[0]).toEqual({
+    expect(schedule[1]!.classes[0]).toEqual({
       startTime: '07:15',
       endTime: '08:00',
       subject: 'Matemática I',
@@ -62,7 +69,7 @@ describe('mapGuardian', () => {
   });
 
   it('preserves null grades for unevaluated terms', () => {
-    expect(student.reportCards[0]!.terms[1]!.subjects[0]).toEqual({
+    expect(reportCards[0]!.terms[1]!.subjects[0]).toEqual({
       name: 'Arte',
       grade: null,
       absences: null,
@@ -70,6 +77,6 @@ describe('mapGuardian', () => {
   });
 
   it('keeps empty days as empty class lists', () => {
-    expect(student.schedule[0]!.classes).toEqual([]);
+    expect(schedule[0]!.classes).toEqual([]);
   });
 });

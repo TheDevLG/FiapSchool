@@ -13,6 +13,8 @@ export const strings = {
     greeting: 'Olá,',
     studentInfo: (className: string, rm: number, period: string) =>
       `${className} - RM ${rm} - ${period}`,
+    loadError: 'Não foi possível carregar os dados.\nTente novamente?',
+    retry: 'TENTAR NOVAMENTE',
   },
   tabs: {
     schedule: 'AGENDA',

@@ -67,3 +67,11 @@ Legenda: `[ ]` a fazer · `[~]` em andamento · `[x]` concluído.
 - [ ] README (setup Android/iOS, prints/vídeo, coverage)
 - [ ] README: seção "Abordagem de SDD" — por que SDD enxuto e sem spec/plan por feature
 - [ ] Splash screen (bônus) e extras se houver tempo
+
+## PR 10 — `feat/async-loading-level-1`
+
+- [ ] `StudentRepository` (getSchedule/getReportCards) + impl JSON com latência
+      simulada na borda
+- [ ] `studentDataSlice` (thunks + `status` por recurso), não persistido
+- [ ] `AsyncContent` (loading/erro/retry) em AGENDA e BOLETIM
+- [ ] Testes do slice (pending/fulfilled/rejected)

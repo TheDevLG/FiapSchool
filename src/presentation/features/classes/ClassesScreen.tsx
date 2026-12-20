@@ -4,7 +4,12 @@ import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 
-import { Dropdown, Header, Screen } from '@/presentation/components';
+import {
+  AsyncContent,
+  Dropdown,
+  Header,
+  Screen,
+} from '@/presentation/components';
 import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { RootStackParamList } from '@/presentation/navigation/types';
 import { strings } from '@/shared/strings/pt-BR';
@@ -16,7 +21,8 @@ import { useScheduleView } from './useScheduleView';
 export function ClassesScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
-  const { dayOptions, selectedDate, selectDate, classes } = useScheduleView();
+  const { status, retry, dayOptions, selectedDate, selectDate, classes } =
+    useScheduleView();
 
   const hasClasses = classes.length > 0;
 
@@ -31,32 +37,34 @@ export function ClassesScreen() {
       </Animated.View>
 
       <Box flex={1} style={styles.content}>
-        <Animated.View entering={enterUp(1)} style={styles.dropdownLayer}>
-          <Dropdown
-            options={dayOptions}
-            selectedKey={selectedDate}
-            onSelect={selectDate}
-          />
-        </Animated.View>
-
-        {hasClasses ? (
-          <ScrollView
-            style={styles.list}
-            contentContainerStyle={styles.listContent}
-            showsVerticalScrollIndicator={false}>
-            {classes.map((session, index) => (
-              <LessonItem
-                key={`${session.startTime}-${session.subject}-${index}`}
-                session={session}
-                index={index}
-              />
-            ))}
-          </ScrollView>
-        ) : (
-          <Animated.View entering={enterUp(2)}>
-            <EmptyDay />
+        <AsyncContent status={status} onRetry={retry}>
+          <Animated.View entering={enterUp(1)} style={styles.dropdownLayer}>
+            <Dropdown
+              options={dayOptions}
+              selectedKey={selectedDate}
+              onSelect={selectDate}
+            />
           </Animated.View>
-        )}
+
+          {hasClasses ? (
+            <ScrollView
+              style={styles.list}
+              contentContainerStyle={styles.listContent}
+              showsVerticalScrollIndicator={false}>
+              {classes.map((session, index) => (
+                <LessonItem
+                  key={`${session.startTime}-${session.subject}-${index}`}
+                  session={session}
+                  index={index}
+                />
+              ))}
+            </ScrollView>
+          ) : (
+            <Animated.View entering={enterUp(2)}>
+              <EmptyDay />
+            </Animated.View>
+          )}
+        </AsyncContent>
       </Box>
     </Screen>
   );
