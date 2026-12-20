@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Pressable, StyleSheet } from 'react-native';
 import Animated, {
   FadeInUp,
+  FadeOut,
   LinearTransition,
   useAnimatedStyle,
   useSharedValue,
@@ -25,33 +26,39 @@ import { SubjectRow } from './SubjectRow';
 type TermAccordionProps = {
   term: Term;
   index: number;
+  // Fires on open and on collapse, so the term stays pinned to the top either way.
+  onFocus?: (offsetY: number) => void;
 };
 
 const CARD_HEIGHT = 90;
 const CHEVRON_SIZE = 14;
 
-export function TermAccordion({ term, index }: TermAccordionProps) {
+export function TermAccordion({ term, index, onFocus }: TermAccordionProps) {
   const [open, setOpen] = useState(false);
   const progress = useSharedValue(0);
+  const offsetY = useRef(0);
 
   const chevronStyle = useAnimatedStyle(() => ({
     transform: [{ rotate: `${progress.value * 180}deg` }],
   }));
 
   const toggle = () => {
-    setOpen(current => {
-      progress.value = withTiming(current ? 0 : 1, {
-        duration: durations.fast,
-        easing: easings.standard,
-      });
-      return !current;
+    const next = !open;
+    progress.value = withTiming(next ? 1 : 0, {
+      duration: next ? durations.fast : durations.slow,
+      easing: easings.standard,
     });
+    setOpen(next);
+    onFocus?.(offsetY.current);
   };
 
   return (
     <Animated.View
       entering={enterUp(index + 2)}
-      layout={LinearTransition.duration(durations.fast)}
+      layout={LinearTransition.duration(open ? durations.fast : durations.slow)}
+      onLayout={event => {
+        offsetY.current = event.nativeEvent.layout.y;
+      }}
       style={open ? styles.openSpacing : styles.closedSpacing}>
       <Pressable onPress={toggle}>
         <Box
@@ -77,6 +84,7 @@ export function TermAccordion({ term, index }: TermAccordionProps) {
       {open ? (
         <Animated.View
           entering={FadeInUp.duration(durations.fast)}
+          exiting={FadeOut.duration(durations.slow)}
           style={styles.subjects}>
           {term.subjects.map((subject, subjectIndex) => (
             <SubjectRow
