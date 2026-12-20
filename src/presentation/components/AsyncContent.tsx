@@ -5,13 +5,13 @@ import { Box, Text, theme } from '@/presentation/theme';
 import type { AsyncStatus } from '@/presentation/store';
 import { strings } from '@/shared/strings/pt-BR';
 
-type Props = {
+type AsyncContentProps = {
   status: AsyncStatus;
   onRetry: () => void;
   children: ReactNode;
 };
 
-export function AsyncContent({ status, onRetry, children }: Props) {
+export function AsyncContent({ status, onRetry, children }: AsyncContentProps) {
   if (status === 'error') {
     return (
       <Box flex={1} style={styles.centered}>
