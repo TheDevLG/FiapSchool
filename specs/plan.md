@@ -43,8 +43,10 @@ src/
 
 - `authSlice` — responsável logado + status de autenticação (persistido).
 - `studentSlice` — aluno selecionado + ano selecionado no boletim.
-- Dados (agenda/boletim) são **síncronos** (vêm do JSON via repositório);
-  `createAsyncThunk` só entra se o carregamento virar assíncrono.
+- `studentDataSlice` — agenda/boletim do aluno, buscados **sob demanda** via
+  `StudentRepository` (`createAsyncThunk` + `status` por recurso). Latência
+  simulada na borda (nível 1); loading/erro/retry prontos. **Não** persistido →
+  re-busca ao reabrir.
 - Persistência: apenas `authSlice` (e o aluno selecionado) via redux-persist
   com storage MMKV.
 
@@ -95,6 +97,10 @@ src/
 - **JSON como fonte de verdade** (não Firebase): garante login por **CPF**
   (Firebase Auth é e-mail) e **zero setup** para quem avalia. A abstração de
   repositório deixa a troca por API/Firebase óbvia — demonstração sem custo.
+- **Carregamento assíncrono (nível 1):** o `StudentRepository` é assíncrono com
+  latência simulada na borda, exercitando loading/erro/retry de forma honesta.
+  Trocar o JSON por HTTP (nível 2) não toca nada acima do repositório. Sem
+  backend real: dependência de rede na avaliação seria risco, não ganho.
 - **SDD caseiro espelhando o Spec Kit** (constitution/spec/plan/tasks) em vez do
   CLI do Spec Kit: para um app pequeno, a cerimônia/boilerplate do framework é
   desproporcional. Conhecemos a ferramenta; foi decisão consciente, não
