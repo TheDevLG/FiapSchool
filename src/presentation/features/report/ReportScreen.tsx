@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef, useState } from 'react';
 import { ScrollView, StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
@@ -17,11 +17,24 @@ import { strings } from '@/shared/strings/pt-BR';
 import { TermAccordion } from './TermAccordion';
 import { useReportView } from './useReportView';
 
+// Lets even the last term, collapsed, still scroll up to the top (~ a card's height).
+const BOTTOM_FOCUS_RESERVE = 100;
+
 export function ReportScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const { status, retry, yearOptions, selectedYear, selectYear, terms } =
     useReportView();
+
+  const scrollRef = useRef<React.ElementRef<typeof ScrollView>>(null);
+  const [viewportHeight, setViewportHeight] = useState(0);
+
+  const focusTerm = (offsetY: number) => {
+    scrollRef.current?.scrollTo({
+      y: Math.max(offsetY - theme.spacing.s, 0),
+      animated: true,
+    });
+  };
 
   return (
     <Screen edges={['top']}>
@@ -45,11 +58,30 @@ export function ReportScreen() {
           </Animated.View>
 
           <ScrollView
+            ref={scrollRef}
+            onLayout={event =>
+              setViewportHeight(event.nativeEvent.layout.height)
+            }
             style={styles.terms}
-            contentContainerStyle={styles.termsContent}
+            contentContainerStyle={[
+              styles.termsContent,
+              viewportHeight > 0 && {
+                paddingBottom: Math.max(
+                  theme.spacing.xl,
+                  viewportHeight - BOTTOM_FOCUS_RESERVE,
+                ),
+              },
+            ]}
             showsVerticalScrollIndicator={false}>
             {terms.map((term, index) => (
-              <TermAccordion key={term.number} term={term} index={index} />
+              // Year in the key remounts the accordions on year change, so an
+              // open term does not stay open after switching years.
+              <TermAccordion
+                key={`${selectedYear}-${term.number}`}
+                term={term}
+                index={index}
+                onFocus={focusTerm}
+              />
             ))}
           </ScrollView>
         </AsyncContent>
