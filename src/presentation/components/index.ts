@@ -1,3 +1,4 @@
+export { AsyncContent } from './AsyncContent';
 export { Button } from './Button';
 export { Dropdown, type DropdownOption } from './Dropdown';
 export { Header } from './Header';

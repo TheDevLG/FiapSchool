@@ -14,10 +14,12 @@ import { mmkvStorage } from '@/data/storage/mmkvStorage';
 
 import authReducer from './authSlice';
 import studentReducer from './studentSlice';
+import studentDataReducer from './studentDataSlice';
 
 const rootReducer = combineReducers({
   auth: authReducer,
   student: studentReducer,
+  studentData: studentDataReducer,
 });
 
 const persistConfig = {
