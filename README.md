@@ -43,9 +43,13 @@ Passo a passo a partir de um clone limpo do repositório.
 - **Node** ≥ 22.11 e **Yarn** (o projeto fixa o Yarn 3.6.4 via `packageManager`;
   rode `corepack enable` para usá-lo automaticamente)
 - **JDK 17**
-- **Android:** Android Studio com o SDK, e um emulador aberto **ou** um dispositivo
-  físico com a depuração USB ativada
+- **Android:** Android Studio com o SDK (com `ANDROID_HOME` e o `platform-tools`
+  no `PATH`), e um emulador aberto **ou** um dispositivo físico com a **depuração
+  USB ou sem fio** (Android 11+) ativada
 - **iOS:** macOS com **Xcode** (e as Command Line Tools) e **Ruby + Bundler + CocoaPods**
+
+> Detalhes do ambiente nativo (Android SDK e variáveis, Watchman no macOS) seguem o
+> guia oficial do React Native: <https://reactnative.dev/docs/set-up-your-environment>.
 
 ### 1. Instalar as dependências
 
@@ -63,6 +67,11 @@ yarn android
 
 O Metro sobe junto. Para iniciá-lo à parte, rode `yarn start` em outro terminal.
 
+> Num dispositivo físico, confirme a conexão com `adb devices` antes do `yarn android`.
+> Para depuração sem fio (Android 11+): no Android Studio, use _Pair Devices Using Wi-Fi_
+> (parear por QR code, sem terminal); ou, por linha de comando, `adb pair <ip>:<porta>`;
+> ou, conectado via USB uma vez, `adb tcpip 5555` e `adb connect <ip-do-aparelho>:5555`.
+
 ### 2b. iOS (macOS)
 
 ```bash
@@ -73,6 +82,14 @@ cd ios && bundle exec pod install && cd ..
 # sobe o app no simulador (ou dispositivo):
 yarn ios
 ```
+
+Como no Android, o Metro sobe junto com o `yarn ios`.
+
+> Para rodar num iPhone físico, abra o workspace gerado pelo `pod install` no Xcode
+> e selecione um time em _Signing & Capabilities_ (no simulador não é necessário).
+
+> Se um build do iOS falhar por cache, `yarn ios:clear-prebuild-caches` limpa o
+> cache do React Native antes de tentar de novo.
 
 Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data/sources/responsaveis.json)):
 
@@ -96,14 +113,20 @@ Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data
 ## Qualidade
 
 ```bash
+yarn validate         # typecheck + lint + test (gate completo, rode antes do PR)
 yarn typecheck        # tsc --noEmit
 yarn lint             # ESLint
-yarn test             # Jest (9 suítes, 46 testes)
+yarn lint:fix         # ESLint com correção automática
+yarn test             # Jest (10 suítes, 50 testes)
 yarn test:coverage    # relatório HTML em coverage/lcov-report/index.html
 ```
 
 Cobertura de testes concentrada no núcleo de lógica (casos de uso, mappers, slices do
 Redux e utilitários de data/nota) — as camadas onde um bug passaria despercebido.
+
+Hooks de Git (via Husky) mantêm o padrão sem esforço manual: no **pre-commit**,
+`lint-staged` roda ESLint `--fix` e Prettier nos arquivos em stage; no **commit-msg**,
+`commitlint` valida a mensagem no formato Conventional Commits.
 
 ## Fonte de design
 
@@ -121,7 +144,7 @@ Escolhas conscientes que vão além dos requisitos da spec, com o porquê.
 assíncrono, com latência simulada na borda da camada de dados — sem backend hospedado.
 
 **Por quê:** o foco do desafio é React Native e arquitetura; uma rede real durante a
-avaliação seria risco (offline, host fora do ar), não ganho. A interface de repositório
+avaliação seria risco (offline, host fora do ar). A interface de repositório
 torna a troca por uma fonte HTTP uma mudança isolada, e o tratamento de
 loading/erro/retry já fica pronto e testado para esse momento.
 
@@ -142,8 +165,7 @@ reduzindo divergências entre design e código.
 `tasks`) em vez de adotar o GitHub Spec Kit.
 
 **Por quê:** para um app deste tamanho, o CLI e o boilerplate do framework seriam
-desproporcionais; preservamos a mesma disciplina de forma enxuta. Foi decisão
-consciente — conhecemos a ferramenta —, não desconhecimento.
+desproporcionais; preservamos a mesma disciplina de forma enxuta.
 
 ## Decisões de produto
 
