@@ -111,10 +111,30 @@ Export do Figma em `_design-export/` (fora do app, não versionado): tokens, spe
 tela, resoluções de divergência de pixel (`inconsistencias.json`), ícones e PNGs de
 referência de cada estado. Os tokens do tema derivam desse export.
 
-Durante a implementação, o **MCP oficial do Figma** foi usado para ler specs, medidas e
-tokens de cada tela diretamente do arquivo de design. Isso tornou o ajuste
-**pixel-perfect** mais rápido e preciso — comparando o render no device com a referência
-e conferindo medidas na fonte — e reduziu divergências entre design e código.
+## Decisões além do escopo
+
+Escolhas conscientes que vão além dos requisitos da spec, com o porquê.
+
+### Sem backend real (dados assíncronos simulados)
+
+**Decisão:** agenda e boletim são buscados sob demanda atrás de um repositório
+assíncrono, com latência simulada na borda da camada de dados — sem backend hospedado.
+
+**Por quê:** o foco do desafio é React Native e arquitetura; uma rede real durante a
+avaliação seria risco (offline, host fora do ar), não ganho. A interface de repositório
+torna a troca por uma fonte HTTP uma mudança isolada, e o tratamento de
+loading/erro/retry já fica pronto e testado para esse momento.
+
+**Ref:** PR #17
+
+### Figma MCP para extração de design
+
+**Decisão:** o **MCP oficial do Figma** foi usado para ler specs, medidas e tokens de
+cada tela diretamente do arquivo de design.
+
+**Por quê:** ajuste **pixel-perfect** mais rápido e preciso a partir da fonte —
+comparando o render no device com a referência e conferindo medidas na origem —
+reduzindo divergências entre design e código.
 
 ## Decisões de produto
 
