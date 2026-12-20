@@ -136,6 +136,15 @@ cada tela diretamente do arquivo de design.
 comparando o render no device com a referência e conferindo medidas na origem —
 reduzindo divergências entre design e código.
 
+### SDD enxuto, sem o GitHub Spec Kit
+
+**Decisão:** mantivemos um SDD caseiro (`constitution` → `spec` → `plan` →
+`tasks`) em vez de adotar o GitHub Spec Kit.
+
+**Por quê:** para um app deste tamanho, o CLI e o boilerplate do framework seriam
+desproporcionais; preservamos a mesma disciplina de forma enxuta. Foi decisão
+consciente — conhecemos a ferramenta —, não desconhecimento.
+
 ## Decisões de produto
 
 - **Espaçamento título → dropdown padronizado entre Agenda e Boletim.** O Figma trazia
