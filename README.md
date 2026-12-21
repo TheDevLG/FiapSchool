@@ -133,6 +133,12 @@ Hooks de Git (via Husky) mantêm o padrão sem esforço manual: no **pre-commit*
 `lint-staged` roda ESLint `--fix` e Prettier nos arquivos em stage; no **commit-msg**,
 `commitlint` valida a mensagem no formato Conventional Commits.
 
+Na nuvem, um workflow de **GitHub Actions** (`.github/workflows/ci.yml`) roda o mesmo
+`yarn validate` (typecheck + lint + `test:coverage`, incluindo o piso de cobertura) a
+cada push na `main` e em todo pull request — o backstop que continua valendo mesmo se
+alguém pular os hooks locais com `--no-verify`. O job usa Node 22 e Corepack (que
+resolve o Yarn Berry versionado no repo) e faz cache do Yarn entre execuções.
+
 ## Fonte de design
 
 Export do Figma em `_design-export/` (fora do app, não versionado): tokens, specs por
