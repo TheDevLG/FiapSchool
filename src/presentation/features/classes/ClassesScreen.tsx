@@ -10,6 +10,7 @@ import {
   Header,
   Screen,
 } from '@/presentation/components';
+import { useConfirmExitOnBack } from '@/presentation/hooks';
 import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { RootStackParamList } from '@/presentation/navigation/types';
 import { strings } from '@/shared/strings/pt-BR';
@@ -23,6 +24,9 @@ export function ClassesScreen() {
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const { status, retry, dayOptions, selectedDate, selectDate, classes } =
     useScheduleView();
+
+  // The schedule is the back-stop tab: a hardware back here would quit the app.
+  useConfirmExitOnBack();
 
   const hasClasses = classes.length > 0;
 
