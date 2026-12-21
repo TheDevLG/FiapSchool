@@ -79,4 +79,13 @@ describe('guardianMapper', () => {
   it('keeps empty days as empty class lists', () => {
     expect(schedule[0]!.classes).toEqual([]);
   });
+
+  it('orders report cards by year, most recent first', () => {
+    const outOfOrder = mapReportCards([
+      { ano: '2023', turma: '5EF', trimestres: [] },
+      { ano: '2025', turma: '7EF', trimestres: [] },
+      { ano: '2024', turma: '6EF', trimestres: [] },
+    ]);
+    expect(outOfOrder.map(card => card.year)).toEqual(['2025', '2024', '2023']);
+  });
 });
