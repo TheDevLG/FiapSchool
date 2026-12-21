@@ -15,6 +15,7 @@ export const strings = {
       `${className} - RM ${rm} - ${period}`,
     loadError: 'Não foi possível carregar os dados.\nTente novamente?',
     retry: 'TENTAR NOVAMENTE',
+    exitHint: 'Pressione voltar novamente para sair do aplicativo',
   },
   tabs: {
     schedule: 'AGENDA',

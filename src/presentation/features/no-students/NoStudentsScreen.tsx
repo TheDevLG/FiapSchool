@@ -3,6 +3,7 @@ import { Image, StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
 
 import { Screen, TextButton } from '@/presentation/components';
+import { useConfirmExitOnBack } from '@/presentation/hooks';
 import { Box, Text, enterDown, enterUp } from '@/presentation/theme';
 import {
   logout,
@@ -17,6 +18,8 @@ import logoImage from '@/assets/images/logo.png';
 export function NoStudentsScreen() {
   const dispatch = useAppDispatch();
   const guardian = useAppSelector(selectGuardian);
+
+  useConfirmExitOnBack();
 
   return (
     <Screen edges={['top', 'bottom']}>

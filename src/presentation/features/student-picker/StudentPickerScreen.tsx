@@ -4,6 +4,7 @@ import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
 
 import { Screen, TextButton } from '@/presentation/components';
+import { useConfirmExitOnBack } from '@/presentation/hooks';
 import { Box, Text, enterUp, theme } from '@/presentation/theme';
 import type { Student } from '@/domain';
 import {
@@ -70,6 +71,9 @@ export function StudentPickerScreen() {
   // Shown as a modal over the tabs (dismissable) or as the forced first screen
   // when a multi-student guardian hasn't chosen yet (nothing to go back to).
   const canDismiss = navigation.canGoBack();
+
+  // Only the forced screen is an app-exit point; the modal dismisses on back.
+  useConfirmExitOnBack(!canDismiss);
 
   const choose = (rm: number) => {
     dispatch(setSelectedStudent(rm));

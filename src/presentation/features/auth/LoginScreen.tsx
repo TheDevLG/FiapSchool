@@ -3,7 +3,7 @@ import { Animated, Image, StyleSheet, TextInput, View } from 'react-native';
 import Reanimated from 'react-native-reanimated';
 
 import { Button, Screen } from '@/presentation/components';
-import { useKeyboardLift } from '@/presentation/hooks';
+import { useConfirmExitOnBack, useKeyboardLift } from '@/presentation/hooks';
 import { Text, enterDown, enterUp, exitUp, theme } from '@/presentation/theme';
 import {
   login,
@@ -25,6 +25,8 @@ const ERROR_BLOCK_HEIGHT = 90;
 export function LoginScreen() {
   const dispatch = useAppDispatch();
   const status = useAppSelector(selectAuthStatus);
+
+  useConfirmExitOnBack();
 
   const [cpf, setCpf] = useState('');
   const [password, setPassword] = useState('');
