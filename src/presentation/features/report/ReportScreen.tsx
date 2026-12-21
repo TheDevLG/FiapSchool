@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ScrollView, StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { useNavigation } from '@react-navigation/native';
@@ -28,6 +28,12 @@ export function ReportScreen() {
 
   const scrollRef = useRef<React.ElementRef<typeof ScrollView>>(null);
   const [viewportHeight, setViewportHeight] = useState(0);
+
+  // Switching the year swaps the whole term list; bring the scroll back to the
+  // top so the new year starts at its first term, not a carried-over offset.
+  useEffect(() => {
+    scrollRef.current?.scrollTo({ y: 0, animated: false });
+  }, [selectedYear]);
 
   const focusTerm = (offsetY: number) => {
     scrollRef.current?.scrollTo({
