@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "validate": "yarn typecheck && yarn lint && yarn test",
+    "validate": "yarn typecheck && yarn lint && yarn test:coverage",
     "prepare": "husky"
   },
   "dependencies": {

@@ -113,16 +113,21 @@ Credenciais de exemplo (dados em [`src/data/sources/responsaveis.json`](src/data
 ## Qualidade
 
 ```bash
-yarn validate         # typecheck + lint + test (gate completo, rode antes do PR)
+yarn validate         # typecheck + lint + test:coverage (gate completo, rode antes do PR)
 yarn typecheck        # tsc --noEmit
 yarn lint             # ESLint
 yarn lint:fix         # ESLint com correção automática
-yarn test             # Jest (10 suítes, 50 testes)
-yarn test:coverage    # relatório HTML em coverage/lcov-report/index.html
+yarn test             # Jest (12 suítes, 59 testes)
+yarn test:coverage    # cobertura + piso de 70%; relatório HTML em coverage/lcov-report/index.html
 ```
 
 Cobertura de testes concentrada no núcleo de lógica (casos de uso, mappers, slices do
-Redux e utilitários de data/nota) — as camadas onde um bug passaria despercebido.
+Redux, view-models e utilitários de data/nota) — as camadas onde um bug passaria
+despercebido. Sobre esse recorte, o `test:coverage` aplica uma catraca contra regressão:
+**70% de branches** — a métrica mais rígida, que garante que os dois lados de cada
+decisão foram testados — e um piso secundário de 60% em statements/funcs/lines. Telas e
+componentes de apresentação ficam fora da conta. O escopo exato está em
+`collectCoverageFrom` (`jest.config.js`).
 
 Hooks de Git (via Husky) mantêm o padrão sem esforço manual: no **pre-commit**,
 `lint-staged` roda ESLint `--fix` e Prettier nos arquivos em stage; no **commit-msg**,
