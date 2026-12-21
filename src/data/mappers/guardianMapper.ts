@@ -55,7 +55,11 @@ function mapReportCard(dto: BoletimAnoDto): ReportCard {
 }
 
 export function mapReportCards(dtos: BoletimAnoDto[]): ReportCard[] {
-  return dtos.map(mapReportCard);
+  // Most recent year first, so the default report card and the year dropdown do
+  // not depend on the source ordering.
+  return dtos
+    .map(mapReportCard)
+    .sort((first, second) => Number(second.year) - Number(first.year));
 }
 
 function mapStudent(dto: AlunoDto): Student {
