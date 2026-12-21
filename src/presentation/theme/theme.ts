@@ -46,6 +46,14 @@ const theme = createTheme({
     dropdown: 10,
     overlay: 20,
   },
+  // Bottom tab bar sizing. `height` is the Figma footer (414x64). `maxInset`
+  // caps the safe-area padding added below it, so a device with a large bottom
+  // inset (e.g. the iOS home indicator, ~34pt) clears the indicator without
+  // inflating the bar into an oversized empty band.
+  tabBar: {
+    height: 64,
+    maxInset: 20,
+  },
   textVariants: {
     defaults: {
       fontFamily: 'Montserrat-Regular',
