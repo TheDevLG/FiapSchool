@@ -1,0 +1,184 @@
+===== Aulas
+FRAME 2:88 "Aulas - Lista de aulas" 908,0 414x800 fill=#000000
+ GROUP 3:220 "Rodapé" 0,736 414x64
+  RECTANGLE 3:221 "Rectangle 1" 0,736 414x64 fill=#262626
+  GROUP 3:222 "Group 2" 75,747 46x40
+   TEXT 3:223 "AGENDA" 75,775 46x12 CENTER/TOP ['AGENDA' Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:224 "calendar-symbol-svgrepo-com 1" 86,747 24x24
+    GROUP 3:225 "Group" 1.28,0 21.43x24
+     GROUP 3:226 "Group" 1.28,0 21.43x24
+      VECTOR 3:227 "Vector" 4.84,0 2.27x4.0 fill=#29F4D5
+      VECTOR 3:228 "Vector" 16.7,0 2.27x4.0 fill=#29F4D5
+      VECTOR 3:229 "Vector" 1.28,2.46 21.43x21.54 fill=#29F4D5
+      VECTOR 3:230 "Vector" 13.15,8.68 6.07x1.79 fill=#29F4D5
+      VECTOR 3:231 "Vector" 13.15,11.91 6.07x1.79 fill=#29F4D5
+      VECTOR 3:232 "Vector" 13.15,15.14 6.07x1.79 fill=#29F4D5
+      VECTOR 3:233 "Vector" 13.15,18.38 6.07x1.79 fill=#29F4D5
+      VECTOR 3:234 "Vector" 4.98,8.68 6.07x1.79 fill=#29F4D5
+      VECTOR 3:235 "Vector" 4.98,11.91 6.07x1.79 fill=#29F4D5
+      VECTOR 3:236 "Vector" 4.98,15.14 6.07x1.79 fill=#29F4D5
+      VECTOR 3:237 "Vector" 4.98,18.38 6.07x1.79 fill=#29F4D5
+  GROUP 3:238 "Group 3" 286,748 48x40
+   TEXT 3:239 "BOLETIM" 286,776 48x12 CENTER/TOP ['BOLETIM' Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:240 "check-file-svgrepo-com 1" 298,748 24x24
+    VECTOR 3:241 "Vector" 3,1 18x22 fill=#FFFFFF
+ GROUP 3:316 "Lista de aulas" 40,366 141x338
+  GROUP 3:301 "Group 6" 40,366 124x43
+   GROUP 3:300 "Group 5" 40,366 90x15
+    TEXT 2:117 "07:15 - 08:00" 56,366 74x15 LEFT/TOP ['07:15 - 08:00' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+    RECTANGLE 3:121 "Rectangle 4" 40,371 6x6 rad=10 stroke=#CCCCCC/1/INSIDE
+   TEXT 3:119 "Matemática I" 56,389 108x20 LEFT/TOP ['Matemática I' Montserrat SemiBold 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:303 "Group 8" 40,425 138x43
+   GROUP 3:302 "Group 7" 40,425 94x15
+    TEXT 3:122 "08:00 - 08:45" 56,425 78x15 LEFT/TOP ['08:00 - 08:45' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+    RECTANGLE 3:123 "Rectangle 5" 40,430 6x6 rad=10 stroke=#CCCCCC/1/INSIDE
+   TEXT 3:124 "Língua Inglesa" 56,448 122x20 LEFT/TOP ['Língua Inglesa' Montserrat SemiBold 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:305 "Group 10" 43,484 138x43
+   GROUP 3:304 "Group 9" 43,484 87x15
+    TEXT 3:126 "09:15 - 10:00" 59,484 71x15 LEFT/TOP ['09:15 - 10:00' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+    RECTANGLE 3:127 "Rectangle 6" 43,489 6x6 rad=10 stroke=#CCCCCC/1/INSIDE
+   TEXT 3:128 "Língua Inglesa" 59,507 122x20 LEFT/TOP ['Língua Inglesa' Montserrat SemiBold 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:307 "Group 12" 43,543 88x43
+   GROUP 3:306 "Group 11" 43,543 88x15
+    TEXT 3:130 "10:00 - 10:45" 59,543 72x15 LEFT/TOP ['10:00 - 10:45' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+    RECTANGLE 3:131 "Rectangle 7" 43,548 6x6 rad=10 stroke=#CCCCCC/1/INSIDE
+   TEXT 3:132 "Ciências" 59,566 69x20 LEFT/TOP ['Ciências' Montserrat SemiBold 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:309 "Group 14" 46,602 85x43
+   GROUP 3:308 "Group 13" 46,602 83x15
+    TEXT 3:134 "10:45 - 11:30" 62,602 67x15 LEFT/TOP ['10:45 - 11:30' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+    RECTANGLE 3:135 "Rectangle 8" 46,607 6x6 rad=10 stroke=#CCCCCC/1/INSIDE
+   TEXT 3:136 "Ciências" 62,625 69x20 LEFT/TOP ['Ciências' Montserrat SemiBold 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:311 "Group 16" 46,661 78x43
+   GROUP 3:310 "Group 15" 46,661 78x15
+    TEXT 3:138 "11:30 - 12:15" 62,661 62x15 LEFT/TOP ['11:30 - 12:15' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+    RECTANGLE 3:139 "Rectangle 9" 46,666 6x6 rad=10 stroke=#CCCCCC/1/INSIDE
+   TEXT 3:140 "Coding" 62,684 60x20 LEFT/TOP ['Coding' Montserrat SemiBold 16 lh=AUTO ls=0% #FFFFFF]
+ GROUP 3:294 "Dropdown dias" 24,297 366x45
+  RECTANGLE 3:295 "Rectangle 2" 24,297 366x45 rad=8 fill=#262626
+  TEXT 3:296 "17 de março, segunda-feira" 40,310 214x20 LEFT/TOP ['17 de março, segunda-feira' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  FRAME 3:297 "down-arrow-svgrepo-com 1" 360,312 14x14
+   VECTOR 3:298 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ TEXT 2:103 "AGENDA" 163,241 92x24 CENTER/TOP ['AGENDA' Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:930 "Cabeçalho" 0,0 414x177
+  GROUP 3:931 "Informações aluno" 104,129 207x48
+   TEXT 3:932 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ['7EF - RM 12567 - Matutino' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:933 "RAFAEL" 175,129 65x20 CENTER/TOP ['RAFAEL' Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 3:934 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ['Olá, ' Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]['GUSTAVO' Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:935 "Ações" 0,0 414x48
+   RECTANGLE 3:936 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 3:937 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 3:938 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ['TROCAR PERFIL' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+FRAME 2:48 "Aulas - Dropdown com dias" 454,0 414x736 fill=#000000
+ GROUP 3:197 "Rodapé" 0,672 414x64
+  RECTANGLE 3:198 "Rectangle 1" 0,672 414x64 fill=#262626
+  GROUP 3:199 "Group 2" 75,683 46x40
+   TEXT 3:200 "AGENDA" 75,711 46x12 CENTER/TOP ['AGENDA' Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:201 "calendar-symbol-svgrepo-com 1" 86,683 24x24
+    GROUP 3:202 "Group" 1.28,0 21.43x24
+     GROUP 3:203 "Group" 1.28,0 21.43x24
+      VECTOR 3:204 "Vector" 4.84,0 2.27x4.0 fill=#29F4D5
+      VECTOR 3:205 "Vector" 16.7,0 2.27x4.0 fill=#29F4D5
+      VECTOR 3:206 "Vector" 1.28,2.46 21.43x21.54 fill=#29F4D5
+      VECTOR 3:207 "Vector" 13.15,8.68 6.07x1.79 fill=#29F4D5
+      VECTOR 3:208 "Vector" 13.15,11.91 6.07x1.79 fill=#29F4D5
+      VECTOR 3:209 "Vector" 13.15,15.14 6.07x1.79 fill=#29F4D5
+      VECTOR 3:210 "Vector" 13.15,18.38 6.07x1.79 fill=#29F4D5
+      VECTOR 3:211 "Vector" 4.98,8.68 6.07x1.79 fill=#29F4D5
+      VECTOR 3:212 "Vector" 4.98,11.91 6.07x1.79 fill=#29F4D5
+      VECTOR 3:213 "Vector" 4.98,15.14 6.07x1.79 fill=#29F4D5
+      VECTOR 3:214 "Vector" 4.98,18.38 6.07x1.79 fill=#29F4D5
+  GROUP 3:215 "Group 3" 286,684 48x40
+   TEXT 3:216 "BOLETIM" 286,712 48x12 CENTER/TOP ['BOLETIM' Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:217 "check-file-svgrepo-com 1" 298,684 24x24
+    VECTOR 3:218 "Vector" 3,1 18x22 fill=#FFFFFF
+ TEXT 3:314 "Sem aulas neste dia" 107,590 200x24 CENTER/TOP ['Sem aulas neste dia' Montserrat Regular 20 lh=AUTO ls=0% #FFFFFF]
+ RECTANGLE 2:66 "no-classroom 1" 43,362 328x208 fill=IMG:98a53cf1:CROP
+ GROUP 3:313 "Dropdown aberto" 24,297 366x324
+  GROUP 3:312 "Opções" 26,349 364x272
+   RECTANGLE 2:73 "Rectangle 3" 26,349 364x272 rad=8 fill=#262626
+   TEXT 2:74 "16 de março, domingo" 42,365 178x20 LEFT/TOP ['16 de março, domingo' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:76 "17 de março, segunda-feira" 42,401 214x20 LEFT/TOP ['17 de março, segunda-feira' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:78 "18 de março, terça-feira" 42,437 185x20 LEFT/TOP ['18 de março, terça-feira' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:80 "19 de março, quarta-feira" 42,473 198x20 LEFT/TOP ['19 de março, quarta-feira' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:82 "20 de março, quinta-feira" 42,509 201x20 LEFT/TOP ['20 de março, quinta-feira' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:84 "21 de março, sexta-feira" 42,545 185x20 LEFT/TOP ['21 de março, sexta-feira' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:86 "22 de março, sábado" 42,583 165x20 LEFT/TOP ['22 de março, sábado' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:288 "Dropdown dias" 24,297 366x45
+   RECTANGLE 3:289 "Rectangle 2" 24,297 366x45 rad=8 fill=#262626
+   TEXT 3:290 "16 de março, domingo" 40,310 178x20 LEFT/TOP ['16 de março, domingo' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:291 "down-arrow-svgrepo-com 1" 360,327 14x14
+    VECTOR 3:292 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ TEXT 2:62 "AGENDA" 163,241 92x24 CENTER/TOP ['AGENDA' Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:920 "Cabeçalho" 0,0 414x177
+  GROUP 3:921 "Informações aluno" 104,129 207x48
+   TEXT 3:922 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ['7EF - RM 12567 - Matutino' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:923 "RAFAEL" 175,129 65x20 CENTER/TOP ['RAFAEL' Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 3:924 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ['Olá, ' Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]['GUSTAVO' Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:925 "Ações" 0,0 414x48
+   RECTANGLE 3:926 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 3:927 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 3:928 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ['TROCAR PERFIL' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+FRAME 2:24 "Aulas - Sem aulas" 0,0 414x736 fill=#000000
+ GROUP 3:180 "Rodapé" 0,672 414x64
+  RECTANGLE 2:41 "Rectangle 1" 0,672 414x64 fill=#262626
+  GROUP 3:178 "Group 2" 75,683 46x40
+   TEXT 3:144 "AGENDA" 75,711 46x12 CENTER/TOP ['AGENDA' Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:146 "calendar-symbol-svgrepo-com 1" 86,683 24x24
+    GROUP 3:147 "Group" 1.28,0 21.43x24
+     GROUP 3:148 "Group" 1.28,0 21.43x24
+      VECTOR 3:149 "Vector" 4.84,0 2.27x4.0 fill=#29F4D5
+      VECTOR 3:150 "Vector" 16.7,0 2.27x4.0 fill=#29F4D5
+      VECTOR 3:151 "Vector" 1.28,2.46 21.43x21.54 fill=#29F4D5
+      VECTOR 3:152 "Vector" 13.15,8.68 6.07x1.79 fill=#29F4D5
+      VECTOR 3:153 "Vector" 13.15,11.91 6.07x1.79 fill=#29F4D5
+      VECTOR 3:154 "Vector" 13.15,15.14 6.07x1.79 fill=#29F4D5
+      VECTOR 3:155 "Vector" 13.15,18.38 6.07x1.79 fill=#29F4D5
+      VECTOR 3:156 "Vector" 4.98,8.68 6.07x1.79 fill=#29F4D5
+      VECTOR 3:157 "Vector" 4.98,11.91 6.07x1.79 fill=#29F4D5
+      VECTOR 3:158 "Vector" 4.98,15.14 6.07x1.79 fill=#29F4D5
+      VECTOR 3:159 "Vector" 4.98,18.38 6.07x1.79 fill=#29F4D5
+  GROUP 3:179 "Group 3" 286,684 48x40
+   TEXT 3:160 "BOLETIM" 286,712 48x12 CENTER/TOP ['BOLETIM' Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:176 "check-file-svgrepo-com 1" 298,684 24x24
+    VECTOR 3:177 "Vector" 3,1 18x22 fill=#FFFFFF
+ TEXT 2:46 "Sem aulas neste dia" 107,590 200x24 CENTER/TOP ['Sem aulas neste dia' Montserrat Regular 20 lh=AUTO ls=0% #FFFFFF]
+ RECTANGLE 2:45 "no-classroom 1" 43,362 328x208 fill=IMG:98a53cf1:CROP
+ GROUP 3:246 "Dropdown dias" 24,297 366x45
+  RECTANGLE 2:43 "Rectangle 2" 24,297 366x45 rad=8 fill=#262626
+  TEXT 2:44 "16 de março, domingo" 40,310 178x20 LEFT/TOP ['16 de março, domingo' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  FRAME 2:68 "down-arrow-svgrepo-com 1" 360,312 14x14
+   VECTOR 2:69 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ TEXT 2:42 "AGENDA" 163,241 92x24 CENTER/TOP ['AGENDA' Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:247 "Cabeçalho" 0,0 414x177
+  GROUP 3:245 "Informações aluno" 104,129 207x48
+   TEXT 2:37 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ['7EF - RM 12567 - Matutino' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 2:39 "RAFAEL" 175,129 65x20 CENTER/TOP ['RAFAEL' Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 2:26 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ['Olá, ' Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]['GUSTAVO' Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:243 "Ações" 0,0 414x48
+   RECTANGLE 3:244 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 2:25 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 2:35 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ['TROCAR PERFIL' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+GROUP 3:908 "Ações" 0,-124 414x48
+ RECTANGLE 3:909 "Rectangle 10" 0,-124 414x48 fill=#000000
+ RECTANGLE 3:910 "logo 1" 16,-108 100x16 fill=IMG:52f06c61:FILL
+ TEXT 3:911 "TROCAR PERFIL" 233,-108 98x15 LEFT/TOP ['TROCAR PERFIL' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+ GROUP 3:912 "Group 1" 355,-108 43x15
+  TEXT 3:913 "SAIR" 355,-108 29x15 LEFT/TOP ['SAIR' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+  FRAME 3:914 "logout-svgrepo-com 1" 388,-105 10x10
+   GROUP 3:915 "Group" 0,0 10x10
+    GROUP 3:916 "Sign_Out" 0,0 10x10
+     VECTOR 3:917 "Vector" 0,0 5x10 fill=#FFFFFF
+     VECTOR 3:918 "Vector" 2.19,2.5 7.81x5.01 fill=#FFFFFF
+GROUP 17:14 "Ações" -454,-124 414x48
+ RECTANGLE 17:15 "Rectangle 10" -454,-124 414x48 fill=#000000
+ RECTANGLE 17:16 "logo 1" -438,-108 100x16 fill=IMG:52f06c61:FILL
+ GROUP 17:18 "Group 1" -99,-108 43x15
+  TEXT 17:19 "SAIR" -99,-108 29x15 LEFT/TOP ['SAIR' Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+  FRAME 17:20 "logout-svgrepo-com 1" -66,-105 10x10
+   GROUP 17:21 "Group" 0,0 10x10
+    GROUP 17:22 "Sign_Out" 0,0 10x10
+     VECTOR 17:23 "Vector" 0,0 5x10 fill=#FFFFFF
+     VECTOR 17:24 "Vector" 2.19,2.5 7.81x5.01 fill=#FFFFFF
+GROUP 17:2 "Ações" -454,-5 414x48
+ RECTANGLE 17:3 "Rectangle 10" -454,-5 414x48 fill=#000000
+ RECTANGLE 17:4 "logo 1" -438,11 100x16 fill=IMG:52f06c61:FILL

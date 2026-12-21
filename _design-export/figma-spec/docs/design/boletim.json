@@ -1,0 +1,103 @@
+{
+  "frame": {
+    "name": "Boletim",
+    "w": 414,
+    "h": "736 (fechado), 1205 (1 aberto), 1796 (2 abertos)",
+    "background": "background"
+  },
+  "header": "componentes-compartilhados.json",
+  "tabBar": "BOLETIM ativa",
+  "title": {
+    "text": "BOLETIM",
+    "type": "screenTitle",
+    "color": "primary",
+    "align": "center",
+    "y": 241,
+    "h": 24
+  },
+  "yearDropdown": {
+    "x": 16,
+    "y": 281,
+    "w": 382,
+    "h": 45,
+    "radius": 8,
+    "background": "surface",
+    "paddingHorizontal": 12,
+    "textType": "body",
+    "example": "7EF - 2025",
+    "gapFromTitle": 16
+  },
+  "yearOptions": {
+    "x": 16,
+    "y": 333,
+    "w": 382,
+    "h": 88,
+    "radius": 8,
+    "background": "surface",
+    "gapFromDropdown": 7,
+    "paddingVertical": 16,
+    "textLeftInset": 17.84,
+    "itemHeight": 20,
+    "itemGap": 16,
+    "textType": "body",
+    "items": ["7EF - 2025", "6EF - 2024"],
+    "overlay": "flutua sobre os trimestres"
+  },
+  "termCard": {
+    "x": 16,
+    "firstY": 342,
+    "w": 382,
+    "h": 90,
+    "radius": 8,
+    "background": "surfaceElevated",
+    "paddingHorizontal": 12,
+    "textType": "bodyBold",
+    "color": "primary",
+    "contentAlign": "centro vertical",
+    "gapFromDropdown": 16,
+    "gapBetweenClosed": 16,
+    "gapToSubjects": 16,
+    "gapAfterSubjects": 32
+  },
+  "subjectRow": {
+    "x": 28,
+    "w": 358,
+    "textType": "captionMedium",
+    "uppercase": true,
+    "chevronSize": 14,
+    "closedHeight": 17,
+    "rowGap": 20,
+    "expandedHeight": 59,
+    "details": {
+      "nota": {
+        "label": "Nota:",
+        "labelX": 28,
+        "valueX": 73,
+        "gapFromTitle": 10
+      },
+      "faltas": {
+        "label": "Faltas:",
+        "labelX": 28,
+        "valueX": 79,
+        "gapFromNota": 4
+      },
+      "type": "captionMedium",
+      "emptyValue": "-"
+    },
+    "gapBetweenExpanded": 20
+  },
+  "subjectsOrder": [
+    "LÍNGUA PORTUGUESA",
+    "PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS",
+    "MATEMÁTICA I",
+    "MATEMÁTICA II",
+    "GEOGRAFIA",
+    "HISTÓRIA",
+    "CIÊNCIAS",
+    "LÍNGUA INGLESA",
+    "ARTE",
+    "PROJETO",
+    "CODING",
+    "EDUCAÇÃO FÍSICA"
+  ]
+}

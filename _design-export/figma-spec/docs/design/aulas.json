@@ -1,0 +1,91 @@
+{
+  "frame": {
+    "name": "Aulas",
+    "w": 414,
+    "h": "736 (800 na lista cheia)",
+    "background": "background"
+  },
+  "header": "componentes-compartilhados.json",
+  "tabBar": "AGENDA ativa",
+  "title": {
+    "text": "AGENDA",
+    "type": "screenTitle",
+    "color": "primary",
+    "align": "center",
+    "y": 241,
+    "h": 24
+  },
+  "dropdown": {
+    "x": 24,
+    "y": 297,
+    "w": 366,
+    "h": 45,
+    "radius": 8,
+    "background": "surface",
+    "paddingHorizontal": 16,
+    "textType": "body",
+    "chevronSize": 14,
+    "example": "17 de março, segunda-feira",
+    "gapFromTitle": 32
+  },
+  "options": {
+    "x": 26,
+    "y": 349,
+    "w": 364,
+    "h": 272,
+    "radius": 8,
+    "background": "surface",
+    "gapFromDropdown": 7,
+    "padding": 16,
+    "itemHeight": 20,
+    "itemGap": 16,
+    "textType": "body",
+    "selectedStyle": null,
+    "overlay": "flutua sobre o conteúdo",
+    "items": "domingo a sábado"
+  },
+  "lessonList": {
+    "firstItemY": 366,
+    "gapFromDropdown": 24,
+    "itemHeight": 43,
+    "itemGap": 16,
+    "x": 40,
+    "bullet": {
+      "size": 6,
+      "radius": 10,
+      "border": "1px #CCCCCC, interna",
+      "fill": null,
+      "topOffset": 5
+    },
+    "gapBulletText": 10,
+    "time": {
+      "type": "caption",
+      "h": 15,
+      "format": "07:15 - 08:00"
+    },
+    "gapTimeSubject": 8,
+    "subject": {
+      "type": "bodySemiBold",
+      "h": 20
+    }
+  },
+  "empty": {
+    "image": {
+      "asset": "no-classes.png",
+      "x": 43,
+      "y": 362,
+      "w": 328,
+      "h": 208,
+      "scaleMode": "crop"
+    },
+    "text": {
+      "value": "Sem aulas neste dia",
+      "type": "fieldLabel",
+      "align": "center",
+      "y": 590,
+      "h": 24
+    },
+    "gapDropdownImage": 20,
+    "gapImageText": 20
+  }
+}

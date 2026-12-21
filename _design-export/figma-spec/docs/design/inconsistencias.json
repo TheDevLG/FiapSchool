@@ -1,0 +1,82 @@
+[
+  {
+    "tela": "Login",
+    "figma": "SENHA está em x=54 no estado inicial e em x=48 nos outros",
+    "sugestao": 48
+  },
+  {
+    "tela": "Login",
+    "figma": "estado \"CPF com máscara\" tem contorno #525252 no texto SENHA",
+    "sugestao": "ignorar, só aparece nesse frame"
+  },
+  {
+    "tela": "Login",
+    "figma": "estado carregando não tem indicador",
+    "sugestao": "ActivityIndicator na cor #000000"
+  },
+  {
+    "tela": "Login",
+    "figma": "erro usa a cor primária, não vermelho",
+    "sugestao": "seguir o Figma"
+  },
+  {
+    "tela": "Aulas",
+    "figma": "itens da lista em x=40, 43 e 46",
+    "sugestao": 40
+  },
+  {
+    "tela": "Aulas",
+    "figma": "painel de opções x=26 e w=364; dropdown x=24 e w=366",
+    "sugestao": "alinhar ao dropdown"
+  },
+  {
+    "tela": "Aulas",
+    "figma": "último dia a 18px do anterior; demais a 16px",
+    "sugestao": 16
+  },
+  {
+    "tela": "Aulas x Boletim",
+    "figma": "margem lateral 24 x 16, padding 16 x 12, distância título-dropdown 32 x 16",
+    "sugestao": "manter cada tela como está"
+  },
+  {
+    "tela": "Boletim",
+    "figma": "gap entre trimestres 16, 24 ou 32 e após 2º trimestre aberto 16",
+    "sugestao": "16 entre fechados e 32 após conteúdo aberto"
+  },
+  {
+    "tela": "Boletim",
+    "figma": "chevron das disciplinas fica 3px abaixo do texto",
+    "sugestao": "decidir: manter ou centralizar"
+  },
+  {
+    "tela": "Boletim",
+    "figma": "gap da disciplina expandida para a fechada 16, demais 20",
+    "sugestao": 20
+  },
+  {
+    "tela": "Boletim",
+    "figma": "dropdown de ano aberto mantém o chevron para baixo; em Aulas ele vira para cima",
+    "sugestao": "virar nos dois"
+  },
+  {
+    "tela": "Boletim",
+    "figma": "card do 3º trimestre com texto em x=32.7 no frame longo",
+    "sugestao": 28
+  },
+  {
+    "tela": "Seleção",
+    "figma": "segunda linha do 2º card em x=29; as demais em 32",
+    "sugestao": 32
+  },
+  {
+    "tela": "Cabeçalho",
+    "figma": "frames não mostram SAIR; variações com SAIR estão soltas na página Aulas",
+    "sugestao": "usar as variações, pois o enunciado pede logout"
+  },
+  {
+    "tela": "Todas",
+    "figma": "sem status bar nem safe area no design",
+    "sugestao": "somar os insets do aparelho"
+  }
+]

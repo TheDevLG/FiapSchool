@@ -1,0 +1,113 @@
+{
+  "header": {
+    "height": 177,
+    "actionsBar": {
+      "height": 48,
+      "background": "background",
+      "logo": {
+        "x": 16,
+        "y": 16,
+        "w": 100,
+        "h": 16
+      },
+      "trocarPerfil": {
+        "text": "TROCAR PERFIL",
+        "type": "caption",
+        "w": 98,
+        "h": 15,
+        "y": 16
+      },
+      "sair": {
+        "text": "SAIR",
+        "type": "caption",
+        "icon": "logout",
+        "iconSize": 10,
+        "gapTextIcon": 4,
+        "y": 16
+      },
+      "paddingRight": 16,
+      "variants": {
+        "trocarPerfil + sair": {
+          "trocarPerfilX": 233,
+          "sairX": 355,
+          "gap": 24
+        },
+        "só trocarPerfil (frames das telas)": {
+          "trocarPerfilX": 300
+        },
+        "só sair (1 aluno)": {
+          "sairX": 355
+        },
+        "só logo": {}
+      }
+    },
+    "greeting": {
+      "y": 64,
+      "h": 29,
+      "align": "center",
+      "parts": [
+        {
+          "text": "Olá, ",
+          "type": "greeting"
+        },
+        {
+          "text": "<PRIMEIRO NOME DO RESPONSÁVEL>",
+          "type": "greetingStrong",
+          "uppercase": true
+        }
+      ]
+    },
+    "studentName": {
+      "y": 129,
+      "h": 20,
+      "align": "center",
+      "type": "bodyMedium",
+      "uppercase": true,
+      "example": "RAFAEL"
+    },
+    "studentInfo": {
+      "y": 157,
+      "h": 20,
+      "align": "center",
+      "type": "body",
+      "format": "{turma} - RM {rm} - {período}",
+      "example": "7EF - RM 12567 - Matutino"
+    },
+    "gaps": {
+      "actionsBar→greeting": 16,
+      "greeting→studentName": 36,
+      "studentName→studentInfo": 8,
+      "studentInfo→screenTitle": 64
+    }
+  },
+  "tabBar": {
+    "height": 64,
+    "background": "surface",
+    "position": "fixo no rodapé",
+    "items": [
+      {
+        "label": "AGENDA",
+        "icon": "calendar",
+        "centerX": 98,
+        "iconTopOffset": 11
+      },
+      {
+        "label": "BOLETIM",
+        "icon": "report",
+        "centerX": 310,
+        "iconTopOffset": 12
+      }
+    ],
+    "iconSize": 24,
+    "gapIconLabel": 4,
+    "labelType": "tabLabel",
+    "activeColor": "primary",
+    "inactiveColor": "textPrimary"
+  },
+  "chevron": {
+    "icon": "chevron-down",
+    "size": 14,
+    "color": "primary",
+    "open": "o mesmo ícone espelhado na vertical (equivale visualmente a rotacionar 180°)"
+  }
+}

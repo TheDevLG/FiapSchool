@@ -1,0 +1,395 @@
+FRAME 3:549 "Boletim - Detalhes das notas e faltas" 1362,0 414x1796 fill=#000000
+ TEXT 3:572 "BOLETIM" 161,241 96x24 CENTER/TOP ["BOLETIM" Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:777 "Group 23" 28,448 358x504
+  GROUP 3:775 "Group 21" 28,448 358x59
+   GROUP 3:590 "Group 4" 28,448 358x15
+    TEXT 3:591 "LÍNGUA PORTUGUESA" 28,448 138x15 LEFT/TOP ["LÍNGUA PORTUGUESA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    FRAME 3:592 "down-arrow-svgrepo-com 1" 372,462 14x14
+     VECTOR 3:593 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+   GROUP 3:760 "Group 19" 28,473 62x34
+    GROUP 3:755 "Group 17" 28,473 62x15
+     TEXT 3:751 "Nota:" 28,473 33x15 LEFT/TOP ["Nota:" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:753 "9,5" 73,473 17x15 LEFT/TOP ["9,5" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    GROUP 3:756 "Group 18" 28,492 60x15
+     TEXT 3:757 "Faltas:" 28,492 39x15 LEFT/TOP ["Faltas: " Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:758 "0" 79,492 9x15 LEFT/TOP ["0" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:776 "Group 22" 28,527 358x59
+   GROUP 3:761 "Group 20" 28,552 64x34
+    GROUP 3:762 "Group 17" 28,552 64x15
+     TEXT 3:763 "Nota:" 28,552 33x15 LEFT/TOP ["Nota:" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:764 "8,0" 73,552 19x15 LEFT/TOP ["8,0" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    GROUP 3:765 "Group 18" 28,571 56x15
+     TEXT 3:766 "Faltas:" 28,571 39x15 LEFT/TOP ["Faltas: " Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:767 "1" 79,571 5x15 LEFT/TOP ["1" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   GROUP 3:594 "Group 5" 28,527 358x15
+    TEXT 3:595 "PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS" 28,527 266x15 LEFT/TOP ["PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    FRAME 3:772 "down-arrow-svgrepo-com 1" 372,542 14x14
+     VECTOR 3:773 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:598 "Group 6" 28,602 358x17
+   TEXT 3:599 "MATEMÁTICA I" 28,602 90x15 LEFT/TOP ["MATEMÁTICA I" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:600 "down-arrow-svgrepo-com 1" 372,605 14x14
+    VECTOR 3:601 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:602 "Group 8" 28,676 358x17
+   TEXT 3:603 "GEOGRAFIA" 28,676 75x15 LEFT/TOP ["GEOGRAFIA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:604 "down-arrow-svgrepo-com 1" 372,679 14x14
+    VECTOR 3:605 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:606 "Group 9" 28,713 358x17
+   TEXT 3:607 "HISTÓRIA" 28,713 60x15 LEFT/TOP ["HISTÓRIA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:608 "down-arrow-svgrepo-com 1" 372,716 14x14
+    VECTOR 3:609 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:610 "Group 10" 28,750 358x17
+   TEXT 3:611 "CIÊNCIAS" 28,750 59x15 LEFT/TOP ["CIÊNCIAS" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:612 "down-arrow-svgrepo-com 1" 372,753 14x14
+    VECTOR 3:613 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:614 "Group 11" 28,787 358x17
+   TEXT 3:615 "LÍNGUA INGLESA" 28,787 106x15 LEFT/TOP ["LÍNGUA INGLESA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:616 "down-arrow-svgrepo-com 1" 372,790 14x14
+    VECTOR 3:617 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:618 "Group 12" 28,824 358x17
+   TEXT 3:619 "ARTE" 28,824 33x15 LEFT/TOP ["ARTE" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:620 "down-arrow-svgrepo-com 1" 372,827 14x14
+    VECTOR 3:621 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:622 "Group 13" 28,861 358x17
+   TEXT 3:623 "PROJETO" 28,861 59x15 LEFT/TOP ["PROJETO" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:624 "down-arrow-svgrepo-com 1" 372,864 14x14
+    VECTOR 3:625 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:626 "Group 14" 28,898 358x17
+   TEXT 3:627 "CODING" 28,898 52x15 LEFT/TOP ["CODING" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:628 "down-arrow-svgrepo-com 1" 372,901 14x14
+    VECTOR 3:629 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:630 "Group 15" 28,935 358x17
+   TEXT 3:631 "EDUCAÇÃO FÍSICA" 28,935 115x15 LEFT/TOP ["EDUCAÇÃO FÍSICA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:632 "down-arrow-svgrepo-com 1" 372,938 14x14
+    VECTOR 3:633 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:634 "Group 7" 28,639 358x17
+   TEXT 3:635 "MATEMÁTICA II" 28,639 94x15 LEFT/TOP ["MATEMÁTICA II" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:636 "down-arrow-svgrepo-com 1" 372,642 14x14
+    VECTOR 3:637 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+ GROUP 3:778 "Group 24" 28,1090 358x504
+  GROUP 3:779 "Group 21" 28,1090 358x59
+   GROUP 3:780 "Group 4" 28,1090 358x15
+    TEXT 3:781 "LÍNGUA PORTUGUESA" 28,1090 138x15 LEFT/TOP ["LÍNGUA PORTUGUESA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    FRAME 3:782 "down-arrow-svgrepo-com 1" 372,1104 14x14
+     VECTOR 3:783 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+   GROUP 3:784 "Group 19" 28,1115 56x34
+    GROUP 3:785 "Group 17" 28,1115 50x15
+     TEXT 3:786 "Nota:" 28,1115 33x15 LEFT/TOP ["Nota:" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:787 "-" 73,1115 5x15 LEFT/TOP ["-" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    GROUP 3:788 "Group 18" 28,1134 56x15
+     TEXT 3:789 "Faltas:" 28,1134 39x15 LEFT/TOP ["Faltas: " Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:790 "-" 79,1134 5x15 LEFT/TOP ["-" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:791 "Group 22" 28,1169 358x59
+   GROUP 3:792 "Group 20" 28,1194 56x34
+    GROUP 3:793 "Group 17" 28,1194 50x15
+     TEXT 3:794 "Nota:" 28,1194 33x15 LEFT/TOP ["Nota:" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:795 "-" 73,1194 5x15 LEFT/TOP ["-" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    GROUP 3:796 "Group 18" 28,1213 56x15
+     TEXT 3:797 "Faltas:" 28,1213 39x15 LEFT/TOP ["Faltas: " Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+     TEXT 3:798 "-" 79,1213 5x15 LEFT/TOP ["-" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   GROUP 3:799 "Group 5" 28,1169 358x15
+    TEXT 3:800 "PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS" 28,1169 266x15 LEFT/TOP ["PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+    FRAME 3:801 "down-arrow-svgrepo-com 1" 372,1184 14x14
+     VECTOR 3:802 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:803 "Group 6" 28,1244 358x17
+   TEXT 3:804 "MATEMÁTICA I" 28,1244 90x15 LEFT/TOP ["MATEMÁTICA I" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:805 "down-arrow-svgrepo-com 1" 372,1247 14x14
+    VECTOR 3:806 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:807 "Group 8" 28,1318 358x17
+   TEXT 3:808 "GEOGRAFIA" 28,1318 75x15 LEFT/TOP ["GEOGRAFIA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:809 "down-arrow-svgrepo-com 1" 372,1321 14x14
+    VECTOR 3:810 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:811 "Group 9" 28,1355 358x17
+   TEXT 3:812 "HISTÓRIA" 28,1355 60x15 LEFT/TOP ["HISTÓRIA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:813 "down-arrow-svgrepo-com 1" 372,1358 14x14
+    VECTOR 3:814 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:815 "Group 10" 28,1392 358x17
+   TEXT 3:816 "CIÊNCIAS" 28,1392 59x15 LEFT/TOP ["CIÊNCIAS" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:817 "down-arrow-svgrepo-com 1" 372,1395 14x14
+    VECTOR 3:818 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:819 "Group 11" 28,1429 358x17
+   TEXT 3:820 "LÍNGUA INGLESA" 28,1429 106x15 LEFT/TOP ["LÍNGUA INGLESA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:821 "down-arrow-svgrepo-com 1" 372,1432 14x14
+    VECTOR 3:822 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:823 "Group 12" 28,1466 358x17
+   TEXT 3:824 "ARTE" 28,1466 33x15 LEFT/TOP ["ARTE" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:825 "down-arrow-svgrepo-com 1" 372,1469 14x14
+    VECTOR 3:826 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:827 "Group 13" 28,1503 358x17
+   TEXT 3:828 "PROJETO" 28,1503 59x15 LEFT/TOP ["PROJETO" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:829 "down-arrow-svgrepo-com 1" 372,1506 14x14
+    VECTOR 3:830 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:831 "Group 14" 28,1540 358x17
+   TEXT 3:832 "CODING" 28,1540 52x15 LEFT/TOP ["CODING" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:833 "down-arrow-svgrepo-com 1" 372,1543 14x14
+    VECTOR 3:834 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:835 "Group 15" 28,1577 358x17
+   TEXT 3:836 "EDUCAÇÃO FÍSICA" 28,1577 115x15 LEFT/TOP ["EDUCAÇÃO FÍSICA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:837 "down-arrow-svgrepo-com 1" 372,1580 14x14
+    VECTOR 3:838 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:839 "Group 7" 28,1281 358x17
+   TEXT 3:840 "MATEMÁTICA II" 28,1281 94x15 LEFT/TOP ["MATEMÁTICA II" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:841 "down-arrow-svgrepo-com 1" 372,1284 14x14
+    VECTOR 3:842 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+ GROUP 3:638 "Dropdown trimestres" 16,342 382x90
+  RECTANGLE 3:639 "Rectangle 2" 16,342 382x90 fill=#4D4D4D rad=8
+  TEXT 3:640 "1º TRIMESTRE" 28,377 117.94x20 LEFT/TOP ["1º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:641 "down-arrow-svgrepo-com 1" 372,394 14x14
+   VECTOR 3:642 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+ GROUP 3:852 "Dropdown trimestres" 16,984 382x90
+  RECTANGLE 3:853 "Rectangle 2" 16,984 382x90 fill=#4D4D4D rad=8
+  TEXT 3:854 "2º TRIMESTRE" 28,1019 117.94x20 LEFT/TOP ["2º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:855 "down-arrow-svgrepo-com 1" 372,1036 14x14
+   VECTOR 3:856 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+ GROUP 3:846 "Dropdown trimestres" 16,1610 382x90
+  RECTANGLE 3:847 "Rectangle 2" 16,1610 382x90 fill=#4D4D4D rad=8
+  TEXT 3:848 "3º TRIMESTRE" 32.7,1645 127.33x20 LEFT/TOP ["3º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:849 "down-arrow-svgrepo-com 1" 366.69,1648 14.61x14
+   VECTOR 3:850 "XMLID_225_" 0,3.18 14.61x7.64 fill=#29F4D5
+ GROUP 3:677 "Rodapé" 0,1732 414x64
+  RECTANGLE 3:678 "Rectangle 1" 0,1732 414x64 fill=#262626
+  GROUP 3:679 "Group 2" 75,1743 46x40
+   TEXT 3:680 "AGENDA" 75,1771 46x12 CENTER/TOP ["AGENDA" Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:681 "calendar-symbol-svgrepo-com 1" 86,1743 24x24
+    GROUP 3:682 "Group" 1.28,0 21.43x24
+     GROUP 3:683 "Group" 1.28,0 21.43x24
+      VECTOR 3:684 "Vector" 4.84,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:685 "Vector" 16.7,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:686 "Vector" 1.28,2.46 21.43x21.54 fill=#FFFFFF
+      VECTOR 3:687 "Vector" 13.16,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:688 "Vector" 13.16,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:689 "Vector" 13.16,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:690 "Vector" 13.16,18.38 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:691 "Vector" 4.98,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:692 "Vector" 4.98,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:693 "Vector" 4.98,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:694 "Vector" 4.98,18.38 6.07x1.79 fill=#FFFFFF
+  GROUP 3:695 "Group 3" 286,1744 48x40
+   TEXT 3:696 "BOLETIM" 286,1772 48x12 CENTER/TOP ["BOLETIM" Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:697 "check-file-svgrepo-com 1" 298,1744 24x24
+    VECTOR 3:698 "Vector" 3,1 18x22 fill=#29F4D5
+ GROUP 3:960 "Cabeçalho" 0,0 414x177
+  GROUP 3:961 "Informações aluno" 104,129 207x48
+   TEXT 3:962 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ["7EF - RM 12567 - Matutino" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:963 "RAFAEL" 175,129 65x20 CENTER/TOP ["RAFAEL" Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 3:964 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ["Olá, " Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]["GUSTAVO" Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:965 "Ações" 0,0 414x48
+   RECTANGLE 3:966 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 3:967 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 3:968 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ["TROCAR PERFIL" Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+ GROUP 3:1153 "Dropdown dias" 16,281 382x45
+  RECTANGLE 3:1154 "Rectangle 2" 16,281 382x45 fill=#262626 rad=8
+  TEXT 3:1155 "7EF - 2025" 28,294 83x20 LEFT/TOP ["7EF - 2025" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  FRAME 3:1156 "down-arrow-svgrepo-com 1" 372,297 14x14
+   VECTOR 3:1157 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+FRAME 3:389 "Boletim - Dropdown  de trimestre aberto" 908,0 414x1205 fill=#000000
+ TEXT 3:427 "BOLETIM" 161,241 96x24 CENTER/TOP ["BOLETIM" Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:548 "Group 16" 28,449 358x424
+  GROUP 3:456 "Group 4" 28,449 358x17
+   TEXT 3:451 "LÍNGUA PORTUGUESA" 28,449 138x15 LEFT/TOP ["LÍNGUA PORTUGUESA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:453 "down-arrow-svgrepo-com 1" 372,452 14x14
+    VECTOR 3:454 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:482 "Group 5" 28,486 358x17
+   TEXT 3:483 "PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS" 28,486 266x15 LEFT/TOP ["PRODUÇÃO E INTERPRETAÇÃO DE TEXTOS" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:484 "down-arrow-svgrepo-com 1" 372,489 14x14
+    VECTOR 3:485 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:487 "Group 6" 28,523 358x17
+   TEXT 3:488 "MATEMÁTICA I" 28,523 90x15 LEFT/TOP ["MATEMÁTICA I" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:489 "down-arrow-svgrepo-com 1" 372,526 14x14
+    VECTOR 3:490 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:497 "Group 8" 28,597 358x17
+   TEXT 3:498 "GEOGRAFIA" 28,597 75x15 LEFT/TOP ["GEOGRAFIA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:499 "down-arrow-svgrepo-com 1" 372,600 14x14
+    VECTOR 3:500 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:502 "Group 9" 28,634 358x17
+   TEXT 3:503 "HISTÓRIA" 28,634 60x15 LEFT/TOP ["HISTÓRIA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:504 "down-arrow-svgrepo-com 1" 372,637 14x14
+    VECTOR 3:505 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:507 "Group 10" 28,671 358x17
+   TEXT 3:508 "CIÊNCIAS" 28,671 59x15 LEFT/TOP ["CIÊNCIAS" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:509 "down-arrow-svgrepo-com 1" 372,674 14x14
+    VECTOR 3:510 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:512 "Group 11" 28,708 358x17
+   TEXT 3:513 "LÍNGUA INGLESA" 28,708 106x15 LEFT/TOP ["LÍNGUA INGLESA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:514 "down-arrow-svgrepo-com 1" 372,711 14x14
+    VECTOR 3:515 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:517 "Group 12" 28,745 358x17
+   TEXT 3:518 "ARTE" 28,745 33x15 LEFT/TOP ["ARTE" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:519 "down-arrow-svgrepo-com 1" 372,748 14x14
+    VECTOR 3:520 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:522 "Group 13" 28,782 358x17
+   TEXT 3:523 "PROJETO" 28,782 59x15 LEFT/TOP ["PROJETO" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:524 "down-arrow-svgrepo-com 1" 372,785 14x14
+    VECTOR 3:525 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:527 "Group 14" 28,819 358x17
+   TEXT 3:528 "CODING" 28,819 52x15 LEFT/TOP ["CODING" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:529 "down-arrow-svgrepo-com 1" 372,822 14x14
+    VECTOR 3:530 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:532 "Group 15" 28,856 358x17
+   TEXT 3:533 "EDUCAÇÃO FÍSICA" 28,856 115x15 LEFT/TOP ["EDUCAÇÃO FÍSICA" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:534 "down-arrow-svgrepo-com 1" 372,859 14x14
+    VECTOR 3:535 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+  GROUP 3:492 "Group 7" 28,560 358x17
+   TEXT 3:493 "MATEMÁTICA II" 28,560 94x15 LEFT/TOP ["MATEMÁTICA II" Montserrat Medium 12 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:494 "down-arrow-svgrepo-com 1" 372,563 14x14
+    VECTOR 3:495 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+ GROUP 3:445 "Dropdown trimestres" 16,342 382x90
+  RECTANGLE 3:446 "Rectangle 2" 16,342 382x90 fill=#4D4D4D rad=8
+  TEXT 3:447 "1º TRIMESTRE" 28,377 117.94x20 LEFT/TOP ["1º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:448 "down-arrow-svgrepo-com 1" 372,394 14x14
+   VECTOR 3:449 "XMLID_225_" 0.7,3.18 13.67x7.64 fill=#29F4D5
+ GROUP 3:537 "Dropdown trimestres" 16,1019 382x90
+  RECTANGLE 3:538 "Rectangle 2" 16,1019 382x90 fill=#4D4D4D rad=8
+  TEXT 3:539 "3º TRIMESTRE" 28,1054 127.33x20 LEFT/TOP ["3º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:540 "down-arrow-svgrepo-com 1" 372,1057 14x14
+   VECTOR 3:541 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:542 "Dropdown trimestres" 16,905 382x90
+  RECTANGLE 3:543 "Rectangle 2" 16,905 382x90 fill=#4D4D4D rad=8
+  TEXT 3:544 "2º TRIMESTRE" 28,940 134.64x20 LEFT/TOP ["2º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:545 "down-arrow-svgrepo-com 1" 372,943 14x14
+   VECTOR 3:546 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:654 "Rodapé" 0,1141 414x64
+  RECTANGLE 3:655 "Rectangle 1" 0,1141 414x64 fill=#262626
+  GROUP 3:656 "Group 2" 75,1152 46x40
+   TEXT 3:657 "AGENDA" 75,1180 46x12 CENTER/TOP ["AGENDA" Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:658 "calendar-symbol-svgrepo-com 1" 86,1152 24x24
+    GROUP 3:659 "Group" 1.28,0 21.43x24
+     GROUP 3:660 "Group" 1.28,0 21.43x24
+      VECTOR 3:661 "Vector" 4.84,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:662 "Vector" 16.7,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:663 "Vector" 1.28,2.46 21.43x21.54 fill=#FFFFFF
+      VECTOR 3:664 "Vector" 13.16,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:665 "Vector" 13.16,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:666 "Vector" 13.16,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:667 "Vector" 13.16,18.38 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:668 "Vector" 4.98,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:669 "Vector" 4.98,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:670 "Vector" 4.98,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:671 "Vector" 4.98,18.38 6.07x1.79 fill=#FFFFFF
+  GROUP 3:672 "Group 3" 286,1153 48x40
+   TEXT 3:673 "BOLETIM" 286,1181 48x12 CENTER/TOP ["BOLETIM" Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:674 "check-file-svgrepo-com 1" 298,1153 24x24
+    VECTOR 3:675 "Vector" 3,1 18x22 fill=#29F4D5
+ GROUP 3:950 "Cabeçalho" 0,0 414x177
+  GROUP 3:951 "Informações aluno" 104,129 207x48
+   TEXT 3:952 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ["7EF - RM 12567 - Matutino" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:953 "RAFAEL" 175,129 65x20 CENTER/TOP ["RAFAEL" Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 3:954 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ["Olá, " Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]["GUSTAVO" Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:955 "Ações" 0,0 414x48
+   RECTANGLE 3:956 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 3:957 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 3:958 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ["TROCAR PERFIL" Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+ GROUP 3:1125 "Dropdown dias" 16,281 382x45
+  RECTANGLE 3:1126 "Rectangle 2" 16,281 382x45 fill=#262626 rad=8
+  TEXT 3:1127 "7EF - 2025" 28,294 83x20 LEFT/TOP ["7EF - 2025" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  FRAME 3:1128 "down-arrow-svgrepo-com 1" 372,297 14x14
+   VECTOR 3:1129 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+FRAME 3:317 "Boletim - Dropdown de ano fechado" 0,0 414x736 fill=#000000
+ GROUP 3:318 "Rodapé" 0,672 414x64
+  RECTANGLE 3:319 "Rectangle 1" 0,672 414x64 fill=#262626
+  GROUP 3:320 "Group 2" 75,683 46x40
+   TEXT 3:321 "AGENDA" 75,711 46x12 CENTER/TOP ["AGENDA" Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:322 "calendar-symbol-svgrepo-com 1" 86,683 24x24
+    GROUP 3:323 "Group" 1.28,0 21.43x24
+     GROUP 3:324 "Group" 1.28,0 21.43x24
+      VECTOR 3:325 "Vector" 4.84,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:326 "Vector" 16.7,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:327 "Vector" 1.28,2.46 21.43x21.54 fill=#FFFFFF
+      VECTOR 3:328 "Vector" 13.16,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:329 "Vector" 13.16,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:330 "Vector" 13.16,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:331 "Vector" 13.16,18.38 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:332 "Vector" 4.98,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:333 "Vector" 4.98,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:334 "Vector" 4.98,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:335 "Vector" 4.98,18.38 6.07x1.79 fill=#FFFFFF
+  GROUP 3:336 "Group 3" 286,684 48x40
+   TEXT 3:337 "BOLETIM" 286,712 48x12 CENTER/TOP ["BOLETIM" Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:338 "check-file-svgrepo-com 1" 298,684 24x24
+    VECTOR 3:339 "Vector" 3,1 18x22 fill=#29F4D5
+ GROUP 3:1048 "Dropdown trimestres" 16,554 382x90
+  RECTANGLE 3:1049 "Rectangle 2" 16,554 382x90 fill=#4D4D4D rad=8
+  TEXT 3:1050 "3º TRIMESTRE" 28,589 134.64x20 LEFT/TOP ["3º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:1051 "down-arrow-svgrepo-com 1" 372,592 14x14
+   VECTOR 3:1052 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:1036 "Dropdown trimestres" 16,448 382x90
+  RECTANGLE 3:1037 "Rectangle 2" 16,448 382x90 fill=#4D4D4D rad=8
+  TEXT 3:1038 "2º TRIMESTRE" 28,483 134.64x20 LEFT/TOP ["2º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:1039 "down-arrow-svgrepo-com 1" 372,486 14x14
+   VECTOR 3:1040 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:1042 "Dropdown trimestres" 16,342 382x90
+  RECTANGLE 3:1043 "Rectangle 2" 16,342 382x90 fill=#4D4D4D rad=8
+  TEXT 3:1044 "1º TRIMESTRE" 28,377 134.64x20 LEFT/TOP ["1º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:1045 "down-arrow-svgrepo-com 1" 372,380 14x14
+   VECTOR 3:1046 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:970 "Dropdown dias" 16,281 382x45
+  RECTANGLE 3:971 "Rectangle 2" 16,281 382x45 fill=#262626 rad=8
+  TEXT 3:972 "7EF - 2025" 28,294 83x20 LEFT/TOP ["7EF - 2025" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  FRAME 3:973 "down-arrow-svgrepo-com 1" 372,297 14x14
+   VECTOR 3:974 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ TEXT 3:347 "BOLETIM" 161,241 96x24 CENTER/TOP ["BOLETIM" Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:940 "Cabeçalho" 0,0 414x177
+  GROUP 3:941 "Informações aluno" 104,129 207x48
+   TEXT 3:942 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ["7EF - RM 12567 - Matutino" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:943 "RAFAEL" 175,129 65x20 CENTER/TOP ["RAFAEL" Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 3:944 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ["Olá, " Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]["GUSTAVO" Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:945 "Ações" 0,0 414x48
+   RECTANGLE 3:946 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 3:947 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 3:948 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ["TROCAR PERFIL" Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+FRAME 3:1054 "Boletim - Dropdown de ano aberto" 454,0 414x736 fill=#000000
+ GROUP 3:1055 "Rodapé" 0,672 414x64
+  RECTANGLE 3:1056 "Rectangle 1" 0,672 414x64 fill=#262626
+  GROUP 3:1057 "Group 2" 75,683 46x40
+   TEXT 3:1058 "AGENDA" 75,711 46x12 CENTER/TOP ["AGENDA" Montserrat Bold 10 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:1059 "calendar-symbol-svgrepo-com 1" 86,683 24x24
+    GROUP 3:1060 "Group" 1.28,0 21.43x24
+     GROUP 3:1061 "Group" 1.28,0 21.43x24
+      VECTOR 3:1062 "Vector" 4.84,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:1063 "Vector" 16.7,0 2.27x3.99 fill=#FFFFFF
+      VECTOR 3:1064 "Vector" 1.28,2.46 21.43x21.54 fill=#FFFFFF
+      VECTOR 3:1065 "Vector" 13.16,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1066 "Vector" 13.16,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1067 "Vector" 13.16,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1068 "Vector" 13.16,18.38 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1069 "Vector" 4.98,8.68 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1070 "Vector" 4.98,11.91 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1071 "Vector" 4.98,15.14 6.07x1.79 fill=#FFFFFF
+      VECTOR 3:1072 "Vector" 4.98,18.38 6.07x1.79 fill=#FFFFFF
+  GROUP 3:1073 "Group 3" 286,684 48x40
+   TEXT 3:1074 "BOLETIM" 286,712 48x12 CENTER/TOP ["BOLETIM" Montserrat Bold 10 lh=AUTO ls=0% #29F4D5]
+   FRAME 3:1075 "check-file-svgrepo-com 1" 298,684 24x24
+    VECTOR 3:1076 "Vector" 3,1 18x22 fill=#29F4D5
+ GROUP 3:1097 "Dropdown trimestres" 16,554 382x90
+  RECTANGLE 3:1098 "Rectangle 2" 16,554 382x90 fill=#4D4D4D rad=8
+  TEXT 3:1099 "3º TRIMESTRE" 28,589 134.64x20 LEFT/TOP ["3º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:1100 "down-arrow-svgrepo-com 1" 372,592 14x14
+   VECTOR 3:1101 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:1092 "Dropdown trimestres" 16,448 382x90
+  RECTANGLE 3:1093 "Rectangle 2" 16,448 382x90 fill=#4D4D4D rad=8
+  TEXT 3:1094 "2º TRIMESTRE" 28,483 134.64x20 LEFT/TOP ["2º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:1095 "down-arrow-svgrepo-com 1" 372,486 14x14
+   VECTOR 3:1096 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ GROUP 3:1102 "Dropdown trimestres" 16,342 382x90
+  RECTANGLE 3:1103 "Rectangle 2" 16,342 382x90 fill=#4D4D4D rad=8
+  TEXT 3:1104 "1º TRIMESTRE" 28,377 134.64x20 LEFT/TOP ["1º TRIMESTRE" Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]
+  FRAME 3:1105 "down-arrow-svgrepo-com 1" 372,380 14x14
+   VECTOR 3:1106 "XMLID_225_" 0,3.18 14x7.64 fill=#29F4D5
+ TEXT 3:1077 "BOLETIM" 161,241 96x24 CENTER/TOP ["BOLETIM" Montserrat Bold 20 lh=AUTO ls=0% #29F4D5]
+ GROUP 3:1078 "Cabeçalho" 0,0 414x177
+  GROUP 3:1079 "Informações aluno" 104,129 207x48
+   TEXT 3:1080 "7EF - RM 12567 - Matutino" 104,157 207x20 CENTER/TOP ["7EF - RM 12567 - Matutino" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:1081 "RAFAEL" 175,129 65x20 CENTER/TOP ["RAFAEL" Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+  TEXT 3:1082 "Olá, GUSTAVO" 122,64 174x29 CENTER/TOP ["Olá, " Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]["GUSTAVO" Montserrat Bold 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:1083 "Ações" 0,0 414x48
+   RECTANGLE 3:1084 "Rectangle 10" 0,0 414x48 fill=#000000
+   RECTANGLE 3:1085 "logo 1" 16,16 100x16 fill=IMG:52f06c61:FILL
+   TEXT 3:1086 "TROCAR PERFIL" 300,16 98x15 LEFT/TOP ["TROCAR PERFIL" Montserrat Regular 12 lh=AUTO ls=0% #FFFFFF]
+ GROUP 3:1124 "Group 25" 16,281 382x140
+  GROUP 3:1087 "Dropdown dias" 17,281 381x45
+   RECTANGLE 3:1088 "Rectangle 2" 17,281 381x45 fill=#262626 rad=8
+   TEXT 3:1089 "7EF - 2025" 28.97,294 82.78x20 LEFT/TOP ["7EF - 2025" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   FRAME 3:1090 "down-arrow-svgrepo-com 1" 372.07,297 13.96x14
+    VECTOR 3:1091 "XMLID_225_" 0,3.18 13.96x7.64 fill=#29F4D5
+  RECTANGLE 3:1115 "Rectangle 3" 16,333 382x88 fill=#262626 rad=8
+ TEXT 3:1116 "7EF - 2025" 33.84,349 187.29x20 LEFT/TOP ["7EF - 2025" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+ TEXT 3:1117 "6EF - 2024" 33.84,385 225.17x20 LEFT/TOP ["6EF - 2024" Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
