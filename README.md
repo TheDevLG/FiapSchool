@@ -141,7 +141,7 @@ resolve o Yarn Berry versionado no repo) e faz cache do Yarn entre execuções.
 
 ## Fonte de design
 
-Export do Figma em `_design-export/` (fora do app, não versionado): tokens, specs por
+Export do Figma em `_design-export/` (fora do app, versionado como referência): tokens, specs por
 tela, resoluções de divergência de pixel (`inconsistencias.json`), ícones e PNGs de
 referência de cada estado. Os tokens do tema derivam desse export.
 

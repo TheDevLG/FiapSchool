@@ -1,0 +1,114 @@
+{
+  "frame": {
+    "name": "Login",
+    "w": 414,
+    "h": 736,
+    "background": "background"
+  },
+  "logo": {
+    "asset": "logo.png",
+    "x": 54,
+    "y": 100,
+    "w": 306,
+    "h": 49
+  },
+  "fields": [
+    {
+      "label": {
+        "text": "CPF",
+        "type": "fieldLabel",
+        "align": "center",
+        "y": 229,
+        "h": 24
+      },
+      "value": {
+        "type": "fieldValue",
+        "align": "center",
+        "y": 278,
+        "h": 39
+      },
+      "line": {
+        "x": 48,
+        "w": 318,
+        "y": 325,
+        "thickness": 1,
+        "emptyColor": "inputLine",
+        "filledColor": "textPrimary"
+      },
+      "totalHeight": 96,
+      "gapLabelValue": 25,
+      "gapValueLine": 8
+    },
+    {
+      "label": {
+        "text": "SENHA",
+        "type": "fieldLabel",
+        "align": "center",
+        "y": 365,
+        "h": 24
+      },
+      "value": {
+        "type": "fieldValue",
+        "align": "center",
+        "y": 414,
+        "h": 39,
+        "mask": "*"
+      },
+      "line": {
+        "x": 48,
+        "w": 318,
+        "y": 461,
+        "thickness": 1,
+        "emptyColor": "inputLine",
+        "filledColor": "textPrimary"
+      },
+      "totalHeight": 96,
+      "gapLabelValue": 25,
+      "gapValueLine": 8
+    }
+  ],
+  "gapBetweenFields": 40,
+  "gapLogoToFirstField": 80,
+  "errorMessage": {
+    "text": "Usuário ou senha inválida.\nPode tentar novamente?",
+    "type": "bodyMedium",
+    "color": "primary",
+    "align": "center",
+    "y": 493,
+    "h": 40,
+    "gapFromPasswordLine": 32
+  },
+  "button": {
+    "text": "FAZER LOGIN",
+    "x": 0,
+    "y": 676,
+    "w": 414,
+    "h": 60,
+    "radius": 0,
+    "background": "primary",
+    "type": "button",
+    "position": "colado no rodapé, largura total"
+  },
+  "states": {
+    "inicial": {
+      "button": "desabilitado, texto #777777"
+    },
+    "cpfPreenchido": {
+      "cpfLine": "#FFFFFF",
+      "senhaLine": "#525252",
+      "button": "desabilitado"
+    },
+    "preenchido": {
+      "lines": "#FFFFFF",
+      "button": "ativo, texto #000000"
+    },
+    "carregando": {
+      "button": "sem texto; nenhum indicador foi desenhado"
+    },
+    "erro": {
+      "message": "visível",
+      "button": "ativo, texto #000000"
+    },
+    "foco": null
+  }
+}

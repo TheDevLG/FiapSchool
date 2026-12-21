@@ -79,4 +79,7 @@ yarn-error.log
 
 # Project internal (not committed)
 .dev-notes/
-_design-export/
+
+# The Figma design export is versioned for reference; this archive only
+# duplicates the extracted figma-spec/ folder, so keep it out.
+_design-export/figma-spec.zip

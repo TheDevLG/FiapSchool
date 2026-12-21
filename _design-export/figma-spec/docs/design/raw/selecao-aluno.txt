@@ -1,0 +1,15 @@
+===== Mudança de Aluno
+FRAME 2:5 "Mudança de aluno" 0,0 414x736 fill=#000000
+ GROUP 3:1183 "Group 1" 16,209 382x318
+  TEXT 3:1159 "Escolha o perfil que você quer visualiza" 60,209 289x58 CENTER/TOP ['Escolha o perfil \nque você quer visualizar' Montserrat Regular 24 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:1169 "Dropdown trimestres" 16,437 382x90
+   RECTANGLE 3:1170 "Rectangle 2" 16,437 382x90 rad=8 fill=#4D4D4D
+   TEXT 3:1171 "JOANA DA SILVA" 32,453 138x20 LEFT/TOP ['JOANA DA SILVA' Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:1179 "2EM - RM 12568 - Matutino" 29,491 213x20 LEFT/TOP ['2EM - RM 12568 - Matutino' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+  GROUP 3:1160 "Dropdown trimestres" 16,331 382x90
+   RECTANGLE 3:1161 "Rectangle 2" 16,331 382x90 rad=8 fill=#4D4D4D stroke=#29F4D5/1/INSIDE
+   TEXT 3:1167 "7EF - RM 12567 - Matutino" 32,385 207x20 LEFT/TOP ['7EF - RM 12567 - Matutino' Montserrat Regular 16 lh=AUTO ls=0% #FFFFFF]
+   TEXT 3:1166 "RAFAEL DA SILVA" 32,347 145x20 LEFT/TOP ['RAFAEL DA SILVA' Montserrat Medium 16 lh=AUTO ls=0% #FFFFFF]
+ FRAME 3:1181 "close-svgrepo-com 1" 374,16 24x24
+  VECTOR 3:1182 "Vector" 3.04,3.04 18.0x18.0 fill=#29F4D5
+ TEXT 3:1184 "FECHAR" 296,18 70x20 LEFT/TOP ['FECHAR' Montserrat Bold 16 lh=AUTO ls=0% #29F4D5]

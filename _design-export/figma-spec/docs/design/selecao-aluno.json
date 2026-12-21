@@ -1,0 +1,56 @@
+{
+  "frame": {
+    "name": "Mudança de aluno",
+    "w": 414,
+    "h": 736,
+    "background": "background"
+  },
+  "close": {
+    "text": "FECHAR",
+    "type": "bodyBold",
+    "color": "primary",
+    "x": 296,
+    "y": 18,
+    "icon": "close",
+    "iconX": 374,
+    "iconY": 16,
+    "iconSize": 24,
+    "gapTextIcon": 8,
+    "paddingRight": 16
+  },
+  "title": {
+    "text": "Escolha o perfil \nque você quer visualizar",
+    "type": "greeting",
+    "align": "center",
+    "y": 209,
+    "h": 58
+  },
+  "card": {
+    "x": 16,
+    "firstY": 331,
+    "w": 382,
+    "h": 90,
+    "radius": 8,
+    "background": "surfaceElevated",
+    "padding": 16,
+    "gapBetween": 16,
+    "gapFromTitle": 64,
+    "name": {
+      "type": "bodyMedium",
+      "uppercase": true,
+      "h": 20
+    },
+    "info": {
+      "type": "body",
+      "h": 20,
+      "format": "{turma} - RM {rm} - {período}"
+    },
+    "gapNameInfo": 18,
+    "selected": {
+      "border": "1px #29F4D5, interna"
+    },
+    "unselected": {
+      "border": null
+    }
+  }
+}

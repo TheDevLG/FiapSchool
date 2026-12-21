@@ -78,7 +78,7 @@ feature, promovido a `components/` só quando um segundo consumidor aparecer.
 
 ## Fonte de design
 
-Export do Figma em `_design-export/` (fora do app, não versionado): `tokens.json`,
+Export do Figma em `_design-export/` (fora do app, versionado como referência): `tokens.json`,
 specs por tela, `inconsistencias.json` (resoluções de divergência de pixel),
 ícones SVG e PNGs de referência de cada estado.
 
